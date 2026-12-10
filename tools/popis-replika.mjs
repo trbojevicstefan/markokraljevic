@@ -85,7 +85,7 @@ function constLiteral(src, name) {
   const st = m.index + m[0].length; return { val: evalLit(src.slice(st, literalEnd(src, st))), at: st };
 }
 const tables = {};
-for (const name of ['INTRO', 'STORY_PANELS', 'PRELAZ', 'LEVEL_INTRO', 'VARIANTS', 'VRH_REC', 'VRH_VILA', 'PV_VILA', 'PV_MILOS', 'DEF_TEXT', 'HINTS', 'KIT_INTRO', 'ZAPISI', 'MOCI2', 'FOE_BOOK']) {
+for (const name of ['INTRO', 'STORY_PANELS', 'PRELAZ', 'LEVEL_INTRO', 'VARIANTS', 'VRH_REC', 'VRH_VILA', 'PV_VILA', 'PV_MILOS', 'DEF_TEXT', 'HINTS', 'KIT_INTRO', 'ZAPISI', 'MOCI2', 'FOE_BOOK', 'MARKO_REC']) {
   const r = constLiteral(GAME, name); if (r?.val !== undefined) tables[name] = r;
 }
 // dialogue tables [[t,'WHO','text',dur],...] anywhere in the game
@@ -122,6 +122,7 @@ for (const [name, t] of Object.entries(tables)) {
 const plain = { VRH_REC: NAR, VRH_VILA: 'RAVIJOJLA', PV_VILA: 'VILA', PV_MILOS: 'MILOŠ' };
 const objStr = { DEF_TEXT: ['RAVIJOJLA', 'vodič'], HINTS: ['RAVIJOJLA', 'uputstvo'], KIT_INTRO: ['RAVIJOJLA', 'vodič'], ZAPISI: [NAR, 'zapis'] };
 for (const [name, [who, kat]] of Object.entries(objStr)) if (tables[name]) for (const [id, t] of Object.entries(tables[name].val)) if (typeof t === 'string') add({ who, text: t, kat: kat === 'vodič' && isHint(t) ? 'uputstvo' : kat, izvor: name, mesto: `${name}.${id}` });
+if (tables.MARKO_REC) for (const [id, t] of Object.entries(tables.MARKO_REC.val)) add({ who: 'MARKO', text: t, kat: 'dijalog', izvor: 'MARKO_REC', mesto: `megdandžija ${id}` });
 if (tables.MOCI2) for (const [id, m] of Object.entries(tables.MOCI2.val)) add({ who: 'RAVIJOJLA', text: `${m.name}. ${m.text}`, kat: 'uputstvo', izvor: 'MOCI2', mesto: `moć ${id}` });
 if (tables.FOE_BOOK) for (const [id, f] of Object.entries(tables.FOE_BOOK.val)) if (f.weak) add({ who: 'RAVIJOJLA', text: `${f.name}: ${f.weak}`, kat: 'uputstvo', izvor: 'FOE_BOOK', mesto: `knjiga dušmana ${id}` });
 for (const [name, who] of Object.entries(plain)) if (tables[name]) tables[name].val.forEach((t, i) => add({ who, text: t, kat: 'razgovor u sceni', izvor: name, mesto: `${name} ${i + 1}` }));

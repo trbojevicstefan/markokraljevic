@@ -203,11 +203,13 @@ def main():
     ap.add_argument('--limit', type=int, default=0)
     ap.add_argument('--ponovi', action='store_true', help='novi snimak mimo keša (uz --ids)')
     ap.add_argument('--niti', type=int, default=3)
+    ap.add_argument('--glas', default='', help='pošalji drugim glasom istog lika, npr. MARKO=<voice_id> (isti klon u drugom nalogu); keš ostaje po glasu iz glasovi.json')
     ap.add_argument('--samo-spoji', action='store_true', help='ništa ne šalje, samo ponovo spaja delove koji su već u kešu')
     a = ap.parse_args()
 
     rep = load('art/glasovi/replike.json')['replike']
     cast = load('art/glasovi/glasovi.json')
+    kao = {cast[k]['voice_id']: v for k, v in (x.split('=') for x in a.glas.split(',') if x)}
     cfg = load('art/glasovi/rezija.json')
     rz = cfg['replike']
     ids = set(filter(None, a.ids.split(',')))
@@ -265,7 +267,7 @@ def main():
     def work(item):
         p, (vid, stab, text, rid) = item
         try:
-            tts(vid, stab, text, p)
+            tts(kao.get(vid, vid), stab, text, p)
         except Exception as e:
             errors.append((rid, str(e)))
             print('GREŠKA', rid, e, flush=True)

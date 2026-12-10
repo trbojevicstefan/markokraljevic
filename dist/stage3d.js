@@ -645,9 +645,14 @@ export async function createStage({canvas, layer, glow, gorge, W, H, zoom, setti
     if (pace.hold > 0) { pace.hold -= gap; return; }
     pace.gaps.push(gap); pace.span += gap;
     if (pace.span < 3000) return;
-    const gaps = pace.gaps.sort((a, b) => a - b), median = gaps[gaps.length >> 1];
+    const gaps = pace.gaps.sort((a, b) => a - b), median = gaps[gaps.length >> 1], p85 = gaps[Math.floor(gaps.length * .85)];
     pace.gaps = []; pace.span = 0;
-    if (median <= 20.5) return;
+    // 9. 12. 2026 (Stefan: „frame rate je između 48 i 58”): a game that drops one frame in six has a fine median and still
+    // stutters, and it stayed on its tier for good. Now two windows in a row with more than 15% of frames a beat late count too.
+    const late = p85 > Math.max(24, median * 1.6);
+    pace.late = late ? (pace.late || 0) + 1 : 0;
+    if (median <= 20.5 && pace.late < 2) return;
+    pace.late = 0;
     autoTier++;
     pace.hold = 2000; // the resize itself costs a frame or two; do not count it
     try { localStorage.setItem(PERF_KEY, JSON.stringify({gpu: gpuName, tier: autoTier})); } catch {}

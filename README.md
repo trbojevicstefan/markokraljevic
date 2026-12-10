@@ -751,3 +751,28 @@ Nova animaciona grafika i izvorni promptovi: `art/animation-prompts.json`; atlas
 ## Pokretanje dvoklikom
 
 Na Windowsu otvori `Igraj.cmd`. Potreban je Node.js 22+. Launcher pokreće lokalni server i tek kada je spreman otvara browser; ako igra već radi, otvara postojeću instancu. Paket `Marko-Tri-srca-Kacanika.zip` sadrži igru i launcher. Za animacione izvore vidi `art/combat-animation-prompts.json`.
+
+## 9. decembar: prvi nivo bez čekanja, bez seckanja, sa kontrom
+
+Stefan: „Prvi nivo da uradiš i doradiš da bude mnogo dobar. Smara me ono kad stojimo i čekamo… smooth gameplay je najbitniji… da moramo da tajmingujemo counter udarac… UI ti je sranje, koliko teksta preko teksta ima.”
+
+- **Nema više stajanja dok traje replika.** Veo pesme i hod dok guslar ili narator govore (`slusa`, 18. novembar) više ne drže Marka: replika ide, a on trči. Mehanika je ostala samo za test (`slusaProba`). Na vašaru su pauze kraće (vino 1,6 s umesto 3,6; potkivanje 1,8 s umesto 3,4).
+- **Seckanje.** Profil u pravom pregledaču (`.tmp-edge/perf.mjs`) pokazao je da oko 60% kadra odlazi na popunjavanje tla šarom koja se svaki kadar ponovo smanjivala (`drawStripFloor`), a kod svake kapije isto toliko na šaru zida (`fillWall`). Obe šare se sada prave jednom, u veličini u kojoj se crtaju (`levelGround`: `G.Z`; `wallPattern`: `wallQ`). Rad po kadru u Kosovskom selu: sa oko 18 ms na oko 2 ms; na bregu sa 29 ms na 2 ms. Važi za sve pohode.
+- **Breg.** Vrh brega se crta kao njegove padine (`drawHum`, `hum` u `world.js`), pa više nema tamnog pravougaonika u zemlji između dve padine.
+- **Platforme za skakanje** (`skakalice` u `world.js`, svoje kocke): na pet slobodnih mesta u selu stoje kola sa senom ili sanduci na koje se skače, a sa njih daske vode do ćupa, korpe ili kovčega.
+- **Kontra i odskok od prvog pohoda.** L tik pred udarac odbija ga i Marko sam uzvraća kontrom; pri kontri zakorači ka protivniku, da udarac stigne i kopljanika. Shift bez pravca je odskok unazad. Veštine „Savršeno odbijanje” (Podrum) i „Kolut” (Pećina) ih sada pojačavaju: duže vreme za odbijanje, kontra udara dvaput, odbijena strela leti nazad; kolut uz pravac.
+- **Udarac pomera.** Marko posle primljenog udarca sklizne unazad (oko 50 px, kraće kad blokira); na zemlju ga obara tek udarac od 24 i više (bilo 20). Protivnika laki udarac pomeri za 12 px, treći u nizu za 44, teški za 64, i to u nekoliko kadrova, a ne skokom.
+- **Megdan sa Kopljanik-bašom.** Novi potez u prvom činu: tri uboda zaredom, treći najjači (`ks:'niz'`); svaki se odbija, a posle trećeg baša stoji otvoren. Arena je šira za 280 px. Tokom megdana nema saveta preko ekrana.
+- **Jedan tekst u isto vreme.** Dok stoji naslov (pohod, megdan), replike i obaveštenja čekaju (`naslovIde`); na ulasku u megdan ide prvo naslov, pa pločica megdandžije, pa guslareva reč ispod nje, široka i niska umesto uske i visoke.
+- **Glasovi.** Snimljeno je 75 delova koji su falili (oko 10.700 znakova): Markova reč nad svakim megdandžijom (`MARKO_REC`), konjušar na vašaru, uvod megdana u selu i replike ostalih pohoda koje su čekale kredite. Šest replika nema dodeljen glas (Arapova straža, telali, narod, stari kaluđer, majka Jevrosima, Murat vezir).
+
+## 9. decembar (2): nagrada za tajming, pravo odbacivanje, mirnije učitavanje
+
+Stefan posle probe: „Frame rate je između 48 i 58, tek pred kraj nivoa je bio oko 60… Fight je nekako dosadan, nisi ubacio ništa novo.”
+
+- **Savršeno odbijanje je događaj** (`savrseno`): vreme uspori, slika se primakne, megdandžiji puca gard. Kontra udara jače (70 umesto 44) i vojnika baca 150 px unazad i obara.
+- **Izmak u poslednji čas** (`izmak`): kad udarac promaši ili prođe kroz Marka zato što se baš tada otkotrljao ili odskočio, vreme uspori, a sledeći Markov udarac u naredne 2,8 s nanosi 1,8 puta više („OSVETA!”). Dok osveta čeka, Marko sija zlatno.
+- **Udarac baca.** Treći u nizu pomera protivnika 70 px, teški 76, kontra 150. Bačen protivnik koji naleti na drugoga obara i njega („SUDAR!”, 8 štete), a onaj kome ponestane puta iza leđa ostaje priteran („PRITERAN!”, 10 štete, omamljen). Marko posle primljenog udarca sklizne oko 65 px.
+- **Teže.** Vojnici svih pohoda udaraju 15% jače; Kopljanik-baša brže ređa svoje poteze.
+- **Učitavanje u pozadini** (`rigPump`): dok se igra, listovi animacija koje niko nije tražio dolaze jedan po jedan sa pauzom, a Markovi po tri; ranije ih se raspakivalo osam odjednom prvih minuta pohoda. U meniju i priči dolaze brzo kao pre.
+- **Automatski kvalitet** (`watchPace` u `stage3d.js`) sada se spušta i kad igra dva puta zaredom ispušta više od 15% kadrova; ranije je gledao samo srednji kadar, pa je igra mogla da ostane na 48–58.

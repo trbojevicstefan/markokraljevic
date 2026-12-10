@@ -819,6 +819,31 @@
   "dc347f59123": {
    "tekst": "Musa ima tri srca. Posle njegovog napada gard se otvara. Odbij ga, a ja ću ga zaslepiti bljeskom.",
    "ton": "[urgent, determined]"
+  },
+  "d138aeefa7f": {
+   "govornik": "GUSLAR",
+   "ton": "[tense storytelling]"
+  },
+  "d7676b6fcae": {
+   "ton": "[shouting]"
+  },
+  "d75a9417f4e": {
+   "ton": "[mocking]"
+  },
+  "d11ab98a8c8": {
+   "ton": "[mocking]"
+  },
+  "db7a6005c95": {
+   "ton": "[mocking]"
+  },
+  "d978c675123": {
+   "ton": "[mocking]"
+  },
+  "d7b76ab85f3": {
+   "ton": "[shouting]"
+  },
+  "d6a9fd75215": {
+   "ton": "[shouting]"
   }
  }
 }

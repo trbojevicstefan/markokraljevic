@@ -1,5 +1,5 @@
 {
- "napravljeno": "2026-11-18",
+ "napravljeno": "2026-12-09",
  "replike": [
   {
    "id": "d8da638d829",
@@ -321,37 +321,37 @@
    "scena": "Prelaz pred pesmu"
   },
   {
-   "id": "db53c8b193e",
+   "id": "dfe07bcc664",
    "who": "GUSLAR",
-   "text": "Musa Kesedžija baca topuz u oblake i dočekuje ga u bele ruke. Drumove i primorje zatvorio je.",
+   "text": "Vuča dženeral baci u tamnicu Miloša od Pocerja, Toplicu Milana i Kosančić Ivana, gde je voda do kolena. Miloš perom raskrvavi obraz i krvlju zapečati knjigu Marku.",
    "kat": "prelaz između pesama",
    "izvor": "PRELAZ",
    "mesta": [
-    "prevoj 1 · Musa Kesedžija"
+    "prevoj 1 · Tamnica Varadina"
    ],
    "nivo": "prevoj",
    "scena": "Prelaz pred pesmu"
   },
   {
-   "id": "deff959f585",
+   "id": "d2129e048d8",
    "who": "GUSLAR",
-   "text": "Prevoj je zaleđen, a na vrhu, kraj kule, čeka Musin poslednji odred.",
+   "text": "Za Dunavom skela ne dočeka. Dvaput Marko skeledžiju viknu, pa ga više ni čekati ne šće, već naćera Šarca na Dunavo i ode pravo pod Varadin.",
    "kat": "prelaz između pesama",
    "izvor": "PRELAZ",
    "mesta": [
-    "prevoj 2 · Zimski prevoj"
+    "prevoj 2 · Preko Dunava"
    ],
    "nivo": "prevoj",
    "scena": "Prelaz pred pesmu"
   },
   {
-   "id": "d1b9bad6884",
+   "id": "dc20b2c4b54",
    "who": "GUSLAR",
-   "text": "Marko vodi Šarca kroz mećavu. Sneg veje, ali junak ne staje.",
+   "text": "Ili grmi, il’ se zemlja trese? Nit’ grmi, nit’ se zemlja trese, već pucaju na gradu topovi: Vuča dženeral slavi šićar.",
    "kat": "prelaz između pesama",
    "izvor": "PRELAZ",
    "mesta": [
-    "prevoj 3 · Mećava"
+    "prevoj 3 · Šenluk na Varadinu"
    ],
    "nivo": "prevoj",
    "scena": "Prelaz pred pesmu"
@@ -606,30 +606,6 @@
     "oranje 3 · Brazda"
    ],
    "nivo": "oranje",
-   "scena": "Prelaz pred pesmu"
-  },
-  {
-   "id": "d0d72a327e9",
-   "who": "GUSLAR",
-   "text": "Pod jelom na Urvini Marko sanja vilinsku pećinu. Šarac kraj njega grize mahovinu, a pred njim vila drži gusle javorove: same gude, same udaraju.",
-   "kat": "prelaz između pesama",
-   "izvor": "prelazPages",
-   "mesta": [
-    "san 1 · San Kraljevića Marka"
-   ],
-   "nivo": "san",
-   "scena": "Prelaz pred pesmu"
-  },
-  {
-   "id": "dbd1323b2b8",
-   "who": "GUSLAR",
-   "text": "U pećini su četiri odaje i u svakoj po jedna pesma. Nema tu megdana ni dušmana. Ko pamti pesme, proći će; ko ne pamti, neka pročita zapis na ulazu.",
-   "kat": "prelaz između pesama",
-   "izvor": "prelazPages",
-   "mesta": [
-    "san 2 · Četiri odaje"
-   ],
-   "nivo": "san",
    "scena": "Prelaz pred pesmu"
   },
   {
@@ -933,9 +909,9 @@
    "scena": "Uvod nivoa"
   },
   {
-   "id": "d7181b0e650",
+   "id": "d82c46758ad",
    "who": "GUSLAR",
-   "text": "Niz Ibar sede guslari i pevaju kako si pogubio Musu, Marko. Turci hoće da im polome gusle i ućutkaju pesmu, a na kraju klisure čeka Musin brat, Đemo Brđanin. Odbrani guslare: dok se peva, bes ti raste.",
+   "text": "Slavu slavi Kraljeviću Marko, slavu slavi svetoga Đorđija. U Marka su mloge uzvanice: dvjesta popa, trista kaluđera, i dvanaest srpskijeh vladika, i četiri stare patrijare.",
    "kat": "uvod nivoa",
    "izvor": "LEVEL_INTRO",
    "mesta": [
@@ -945,9 +921,9 @@
    "scena": "Uvod nivoa"
   },
   {
-   "id": "d391f56272c",
+   "id": "d8ab23bf176",
    "who": "GUSLAR",
-   "text": "Miroč-planina. Pobratim Miloš je zapevao lepše od vile, a vila Ravijojla to ne prašta. Stigni je na Šarcu, pa spasi orliće sa bukve koju pale palikuće.",
+   "text": "Miroč-planina. Jašeš uz pobratima Miloša, sve konj do konja. Ovo je vilina gora, Marko: pazi šta se u njoj peva.",
    "kat": "uvod nivoa",
    "izvor": "LEVEL_INTRO",
    "mesta": [
@@ -981,9 +957,9 @@
    "scena": "Uvod nivoa"
   },
   {
-   "id": "de27c3964ef",
+   "id": "d921ed4fbb6",
    "who": "GUSLAR",
-   "text": "Musa Kesedžija je zatvorio drumove i primorje. Prevoj je zaleđen, a njegov poslednji odred čeka na vrhu.",
+   "text": "Iz tamnice Varadina, gde je voda do kolena, Miloš od Pocerja krvlju zapečati knjigu: „Izbavljaj me, pobratime Marko!” Marko pregazi Dunav na Šarcu i ode pravo pod Varadin, u polje zeleno.",
    "kat": "uvod nivoa",
    "izvor": "LEVEL_INTRO",
    "mesta": [
@@ -993,9 +969,9 @@
    "scena": "Uvod nivoa"
   },
   {
-   "id": "dc8b8780ff5",
+   "id": "d707e1343b2",
    "who": "GUSLAR",
-   "text": "Ovo je moja pećina, Marko. Kristali pokazuju prolaz, a Turci su se zavukli i ovde.",
+   "text": "Žeđ ti je dodijala, Marko, a Šarac jedva nosi.",
    "kat": "uvod nivoa",
    "izvor": "LEVEL_INTRO",
    "mesta": [
@@ -1017,9 +993,9 @@
    "scena": "Uvod nivoa"
   },
   {
-   "id": "dca8a0ff4b5",
+   "id": "d2b5acb6a96",
    "who": "GUSLAR",
-   "text": "Kroz ovu trsku Turci su jurili sokola i slomili mu krilo. Nađi ga i previj mu krilo: soko ne zaboravlja dobro. Strelci vrebaju iz trske.",
+   "text": "Tri bijela dana lovite, a ništa niste ulovili. Na zelenom jezeru plove utve zlatokrile: priđi veziru Muratu na obali, Marko.",
    "kat": "uvod nivoa",
    "izvor": "LEVEL_INTRO",
    "mesta": [
@@ -1041,9 +1017,9 @@
    "scena": "Uvod nivoa"
   },
   {
-   "id": "d20ff9e3428",
+   "id": "daad36df785",
    "who": "GUSLAR",
-   "text": "Arapin je kraj mora podigao kulu i uzima svadbarinu: ni jedni svatovi ne prođu dok ne plate. Zarobljene svatove drži u kavezima. Razbij kaveze, Marko, pa ukini svadbarinu.",
+   "text": "Poranio Kraljeviću Marko, poranio niz Kosovo ravno. Devet godina Arap prekomorac drži Kosovo u zakupu i uzima svadbarinu. Na vodi Servani čeka te Kosovka devojka.",
    "kat": "uvod nivoa",
    "izvor": "LEVEL_INTRO",
    "mesta": [
@@ -1115,76 +1091,52 @@
    "scena": "Uvod nivoa (noć, oluja)"
   },
   {
-   "id": "dbd819c4a4d",
-   "who": "MARKO",
-   "text": "„Božja pomoć, Kosovko devojko! Lepa ti si, seko, mlađa bila, krasna ti si stasa i uzrasta; al’ te, seko, kosa pokvarila: jer si tako, seko, osedila?”",
+   "id": "d1531068d54",
+   "who": "GUSLAR",
+   "text": "Krenu Šarca, ode niz Kosovo, dobra Šarca vrlo rasrdio: iz kopita živa vatra seva, iz nozdrva modar plamen liže. Srdit Marko jezdi niz Kosovo, roni suze niz junačko lice.",
    "kat": "razgovor u sceni",
-   "izvor": "KOSOVKA_RAZGOVOR",
+   "izvor": "JEZDI_REC",
    "mesta": [
-    "KOSOVKA_RAZGOVOR 1"
+    "JEZDI_REC 1"
    ],
-   "nivo": "rusevine",
-   "scena": "Kosovka devojka i svadbarina"
-  },
-  {
-   "id": "daca586fbf8",
-   "who": "KOSOVKA DEVOJKA",
-   "text": "„Evo ima devet godin’ dana kako dođe Arap prekomorac, pa od cara Kosovo zakupi: ko s’ udaje, trideset dukata; ko se ženi, trideset i četiri. A u mene braća siromašna, nema blaga da Arapu daju.”",
-   "kat": "razgovor u sceni",
-   "izvor": "KOSOVKA_RAZGOVOR",
-   "mesta": [
-    "KOSOVKA_RAZGOVOR 2"
-   ],
-   "nivo": "rusevine",
-   "scena": "Kosovka devojka i svadbarina"
-  },
-  {
-   "id": "d5feee9164f",
-   "who": "KOSOVKA DEVOJKA",
-   "text": "„Ovo meni tužnoj reda dođe da dovečer odem Arapinu. Volim, brate, izgubiti glavu nego ljubiti svoj zemlji dušmana!”",
-   "kat": "razgovor u sceni",
-   "izvor": "KOSOVKA_RAZGOVOR",
-   "mesta": [
-    "KOSOVKA_RAZGOVOR 3"
-   ],
-   "nivo": "rusevine",
-   "scena": "Kosovka devojka i svadbarina"
-  },
-  {
-   "id": "d7777c9009e",
-   "who": "MARKO",
-   "text": "„Ne šali se, u vodu ne skači, nemoj, seko, duše ogrešiti! Na ti, seko, trideset dukata, pak ti idi svome belom dvoru; samo kaži Arapove dvore, ja ću platit svadbarinu za te.”",
-   "kat": "razgovor u sceni",
-   "izvor": "KOSOVKA_RAZGOVOR",
-   "mesta": [
-    "KOSOVKA_RAZGOVOR 4"
-   ],
-   "nivo": "rusevine",
-   "scena": "Kosovka devojka i svadbarina"
-  },
-  {
-   "id": "d6f4e6e45fa",
-   "who": "KOSOVKA DEVOJKA",
-   "text": "„Nisu dvori, već šatori pusti. Gdi se onaj svilen barjak vije, onde j’ šator crnog Arapina, sva avlija glavam’ nakićena. Arap ima četrdeset slugu što čuvaju stražu oko njega.”",
-   "kat": "razgovor u sceni",
-   "izvor": "KOSOVKA_RAZGOVOR",
-   "mesta": [
-    "KOSOVKA_RAZGOVOR 5"
-   ],
-   "nivo": "rusevine",
-   "scena": "Kosovka devojka i svadbarina"
+   "nivo": "sve",
+   "scena": "Ostalo"
   },
   {
    "id": "d3c890150ae",
    "who": "MARKO",
    "text": "„Oj davori, ti Kosovo ravno! Što si danas dočekalo, tužno, posle našeg kneza čestitoga, da Arapi sad po tebi sude! Danas ću vas, braćo, osvetiti, osvetiti, ili poginuti.”",
    "kat": "razgovor u sceni",
-   "izvor": "KOSOVKA_RAZGOVOR",
+   "izvor": "JEZDI_REC",
    "mesta": [
-    "KOSOVKA_RAZGOVOR 6"
+    "JEZDI_REC 2"
    ],
-   "nivo": "rusevine",
-   "scena": "Kosovka devojka i svadbarina"
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d815b6e4ed9",
+   "who": "ARAPOVA STRAŽA",
+   "text": "„Gospodine, Arap-prekomorče, čudan junak jezdi niz Kosovo na vitezu konju šarenome: iz kopita živa vatra seva, iz nozdrva modar plamen liže; hoće junak na nas udariti!”",
+   "kat": "razgovor u sceni",
+   "izvor": "JEZDI_REC",
+   "mesta": [
+    "JEZDI_REC 3"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "dd9208026dd",
+   "who": "ARAPIN",
+   "text": "„Deco moja, četrdeset slugu, ne sme junak na nas udariti: valjada je našao devojku, pa nam ide, nosi svadbarinu. Iziđ’te pred našu avliju, primite mu konja i oružje, pustite ga meni pod šatore: neću blaga, uzeću mu glavu, da dobijem konja prema sebi.”",
+   "kat": "razgovor u sceni",
+   "izvor": "JEZDI_REC",
+   "mesta": [
+    "JEZDI_REC 4"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
   },
   {
    "id": "dbaa066eda6",
@@ -1475,9 +1427,9 @@
    "scena": "Saveti i uputstva"
   },
   {
-   "id": "d3c8aa15f3a",
+   "id": "d965f22860e",
    "who": "RAVIJOJLA",
-   "text": "Udri ga topuzom (J). Kad on zamahne, podigni štit (L) ili odskoči, pa uzvrati.",
+   "text": "Udri ga topuzom (J). Kad zamahne, pritisni L tik pred udarac: odbijaš ga i uzvraćaš kontrom. Shift je odskok unazad.",
    "kat": "uputstvo",
    "izvor": "HINTS",
    "mesta": [
@@ -1775,6 +1727,54 @@
    "scena": "Saveti i uputstva"
   },
   {
+   "id": "dd2a7c2a056",
+   "who": "RAVIJOJLA",
+   "text": "„Pa ćem’ onda na polje izići i iznova mejdan započeti.” Arap prekomorac bije teškim buzdovanom: kad mu se zabije u zemlju, udri; kad vitla, odskoči.",
+   "kat": "savet",
+   "izvor": "KIT_INTRO",
+   "mesta": [
+    "KIT_INTRO.arap"
+   ],
+   "nivo": "sve",
+   "scena": "Saveti i uputstva"
+  },
+  {
+   "id": "db2d2b415e3",
+   "who": "RAVIJOJLA",
+   "text": "„Stani, Marko, plati brodarinu!” „Il’ ćeš, vilo, groša il’ dukata?” „Neću, Marko, groša ni dukata, veće oću tvoje oči čarne i od Šarca noge do kičica!” Vila juriša na jelenu: skoči ili odbij (L) kad proleti.",
+   "kat": "uputstvo",
+   "izvor": "KIT_INTRO",
+   "mesta": [
+    "KIT_INTRO.brodarica"
+   ],
+   "nivo": "sve",
+   "scena": "Saveti i uputstva"
+  },
+  {
+   "id": "d49c8a61345",
+   "who": "RAVIJOJLA",
+   "text": "„Đeco moja, dvanaest delija, vidite li onaj pramen magle ispod gore čarne? U magli je Kraljeviću Marko: gle kako je naljutio Šarca! Neka Bog zna, dobra biti neće.” Vezir juriša na belom atu: skoči ili odbij (L) kad proleti.",
+   "kat": "uputstvo",
+   "izvor": "KIT_INTRO",
+   "mesta": [
+    "KIT_INTRO.vezir"
+   ],
+   "nivo": "sve",
+   "scena": "Saveti i uputstva"
+  },
+  {
+   "id": "d6395ed36b7",
+   "who": "RAVIJOJLA",
+   "text": "Vuča dženeral beži na tankoj bedeviji pod zidine Varadina. Skoči ili odbij (L) kad proleti, pa ljuljni topuzinu za njim (I): sapom od topuza pada u zelenu travu.",
+   "kat": "uputstvo",
+   "izvor": "KIT_INTRO",
+   "mesta": [
+    "KIT_INTRO.vuca"
+   ],
+   "nivo": "sve",
+   "scena": "Saveti i uputstva"
+  },
+  {
    "id": "d6a58a96c24",
    "who": "RAVIJOJLA",
    "text": "Crni vrač ne hoda: nestaje u dimu i pojavljuje se drugde. Čini mu odbij (L) pravo u njega, štap mu odbij pa udri dok je iscrpljen. Kad se podeli u senke, Vilinsko oko (O) pokazuje pravog.",
@@ -1787,9 +1787,9 @@
    "scena": "Saveti i uputstva"
   },
   {
-   "id": "d7e4f7f9ffb",
+   "id": "d570c4be9e4",
    "who": "RAVIJOJLA",
-   "text": "Hasan-aga: nijedan topuz ne probija njegov oklop. Navuci ga da se zaleti u stub, pa udri dok je ošamućen.",
+   "text": "Hasan-aga, carev čauš-baša, čuva put do čadora: nijedan topuz ne probija njegov oklop. Navuci ga da se zaleti u stub ili u bure baruta, pa udri dok je ošamućen.",
    "kat": "savet",
    "izvor": "KIT_INTRO",
    "mesta": [
@@ -1932,10 +1932,10 @@
    "scena": "Saveti i uputstva"
   },
   {
-   "id": "d90a4b4e776",
+   "id": "d138aeefa7f",
    "who": "RAVIJOJLA",
-   "text": "Kopljanik-baša drži selo pod opsadom. Gađa kopljem izdaleka i preskoči te kad mu priđeš. Odbij koplje (L) i ne daj mu mesta.",
-   "kat": "uputstvo",
+   "text": "Kopljanik-baša drži selo pod opsadom. Kad naniže tri uboda, odbij ih štitom u pravi čas, pa uzvrati. Kad jurne, skloni se pred kola sa senom: koplje mu se zabije u seno. A košnice na daskama čekaju tvoj topuz.",
+   "kat": "savet",
    "izvor": "KIT_INTRO",
    "mesta": [
     "KIT_INTRO.kopljanik"
@@ -2004,9 +2004,9 @@
    "scena": "Zapis legende"
   },
   {
-   "id": "d3e7c68cb5e",
+   "id": "da53e823b39",
    "who": "GUSLAR",
-   "text": "Musa Kesedžija je zatvorio drumove i primorje; samo je Marko smeo da izađe pred njega.",
+   "text": "„Bogom brate, Kraljeviću Marko! Uvati me Vuča dženerale i još moja oba pobratima; bacio nas na dno u tavnicu, đeno leži voda do koljena, a junačke kosti do ramena. Izbavljaj me, pobratime Marko, jal’ za blago, jali na junaštvo.” Knjiga Miloša od Pocerja, krvlju zapečaćena.",
    "kat": "zapis",
    "izvor": "ZAPISI",
    "mesta": [
@@ -2110,6 +2110,199 @@
    ],
    "nivo": "azak",
    "scena": "Zapis legende"
+  },
+  {
+   "id": "d6a9fd75215",
+   "who": "MARKO",
+   "text": "„Nema više svadbarine na Kosovu, dok je Marku na ramenu glave!”",
+   "kat": "dijalog",
+   "izvor": "MARKO_REC",
+   "mesta": [
+    "megdandžija arap",
+    "megdandžija arapin"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d6f9688ef29",
+   "who": "MARKO",
+   "text": "„Ni groša, vilo, ni dukata!”",
+   "kat": "dijalog",
+   "izvor": "MARKO_REC",
+   "mesta": [
+    "megdandžija brodarica"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d9f45f4b359",
+   "who": "MARKO",
+   "text": "„Teško tebe, Murate vezire, lov loveći, krivo dijeleći!”",
+   "kat": "dijalog",
+   "izvor": "MARKO_REC",
+   "mesta": [
+    "megdandžija vezir"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d7676b6fcae",
+   "who": "MARKO",
+   "text": "„Dok je meni Šarca i topuza, neće Turčin po mom selu harač brati!”",
+   "kat": "dijalog",
+   "izvor": "MARKO_REC",
+   "mesta": [
+    "megdandžija kopljanik"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d515e2bbc9c",
+   "who": "MARKO",
+   "text": "„Brata si pošao da osvetiš, Đemo, a ni sebe nisi sačuvao.”",
+   "kat": "dijalog",
+   "izvor": "MARKO_REC",
+   "mesta": [
+    "megdandžija djemo"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d39318944fc",
+   "who": "MARKO",
+   "text": "„Lovio si, aga, po tuđoj gori. Sad neka tebe gora pamti.”",
+   "kat": "dijalog",
+   "izvor": "MARKO_REC",
+   "mesta": [
+    "megdandžija lovac"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "dbabf56673a",
+   "who": "MARKO",
+   "text": "„Teška ti je bila sekira, dželate, ali je pravda teža.”",
+   "kat": "dijalog",
+   "izvor": "MARKO_REC",
+   "mesta": [
+    "megdandžija dzelat"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d1f59f63c50",
+   "who": "MARKO",
+   "text": "„Ni oklop ti ne pomože, Hasan-aga: gvožđe puca, a junačko srce ne puca.”",
+   "kat": "dijalog",
+   "izvor": "MARKO_REC",
+   "mesta": [
+    "megdandžija hasan"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d11ab98a8c8",
+   "who": "MARKO",
+   "text": "„Brz ti je bio konj, beže, al’ je moj topuz brži.”",
+   "kat": "dijalog",
+   "izvor": "MARKO_REC",
+   "mesta": [
+    "megdandžija beg"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d66538471eb",
+   "who": "MARKO",
+   "text": "„Ko ognjem preti, u ognju i skonča.”",
+   "kat": "dijalog",
+   "izvor": "MARKO_REC",
+   "mesta": [
+    "megdandžija ognjeni"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "db7a6005c95",
+   "who": "MARKO",
+   "text": "„Pade ti barjak, bajraktare. Pod mojim se ne pada.”",
+   "kat": "dijalog",
+   "izvor": "MARKO_REC",
+   "mesta": [
+    "megdandžija bajraktar"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d75a9417f4e",
+   "who": "MARKO",
+   "text": "„Visoko si skakao, aga, a nisko si pao.”",
+   "kat": "dijalog",
+   "izvor": "MARKO_REC",
+   "mesta": [
+    "megdandžija janicar"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d978c675123",
+   "who": "MARKO",
+   "text": "„Izdaleka ti je puška tukla, baša, a megdan se izbliza deli.”",
+   "kat": "dijalog",
+   "izvor": "MARKO_REC",
+   "mesta": [
+    "megdandžija basa"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d9426a77d0a",
+   "who": "MARKO",
+   "text": "„I ala ima kraj, kad je junak nađe.”",
+   "kat": "dijalog",
+   "izvor": "MARKO_REC",
+   "mesta": [
+    "megdandžija azdaja"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d7b76ab85f3",
+   "who": "MARKO",
+   "text": "„Rekoh vam, Turci: ne gaz’te oranja!”",
+   "kat": "dijalog",
+   "izvor": "MARKO_REC",
+   "mesta": [
+    "megdandžija trio"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "db17cb8e7e3",
+   "who": "MARKO",
+   "text": "„Tvoje su čini dim, vraču, a moj je topuz gvožđe.”",
+   "kat": "dijalog",
+   "izvor": "MARKO_REC",
+   "mesta": [
+    "megdandžija vrac"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
   },
   {
    "id": "d9de26c94d9",
@@ -2514,7 +2707,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "slay · game.js:286"
+    "slay · game.js:307"
    ],
    "nivo": "musa",
    "scena": "Megdan sa Musom"
@@ -2526,7 +2719,8 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "slay · game.js:286"
+    "slay · game.js:307",
+    "useVrati · game.js:3903"
    ],
    "nivo": "musa",
    "scena": "Megdan sa Musom"
@@ -2538,7 +2732,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "dropSablja · game.js:289"
+    "dropSablja · game.js:310"
    ],
    "nivo": "tvrdjava",
    "scena": "Marko poznaje očinu sablju"
@@ -2550,7 +2744,7 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "updateTravelers · game.js:366"
+    "updateTravelers · game.js:387"
    ],
    "nivo": "musa",
    "scena": "Kačanik: putnici"
@@ -2562,7 +2756,7 @@
    "kat": "uputstvo",
    "izvor": "speak",
    "mesta": [
-    "updateTravelers · game.js:376"
+    "updateTravelers · game.js:397"
    ],
    "nivo": "musa",
    "scena": "Kačanik: putnici"
@@ -2574,7 +2768,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateMindPuzzles · game.js:640"
+    "updateMindPuzzles · game.js:661"
    ],
    "nivo": "sve",
    "scena": "Zagonetke (vaga, vilinsko kolo)"
@@ -2586,7 +2780,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateMindPuzzles · game.js:641"
+    "updateMindPuzzles · game.js:662"
    ],
    "nivo": "sve",
    "scena": "Zagonetke (vaga, vilinsko kolo)"
@@ -2598,7 +2792,7 @@
    "kat": "savet",
    "izvor": "speak",
    "mesta": [
-    "updateCannons · game.js:782"
+    "updateCannons · game.js:803"
    ],
    "nivo": "sve",
    "scena": "Saveti i uputstva"
@@ -2610,7 +2804,7 @@
    "kat": "uputstvo",
    "izvor": "speak",
    "mesta": [
-    "updateGunner · game.js:874"
+    "updateGunner · game.js:895"
    ],
    "nivo": "sve",
    "scena": "Saveti i uputstva"
@@ -2622,7 +2816,7 @@
    "kat": "uputstvo",
    "izvor": "speak",
    "mesta": [
-    "drawSoldier · game.js:1373"
+    "drawSoldier · game.js:1471"
    ],
    "nivo": "sve",
    "scena": "Saveti i uputstva"
@@ -2634,7 +2828,8 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "collectCudo · game.js:2216"
+    "collectCudo · game.js:2346",
+    "useTabor · game.js:3798"
    ],
    "nivo": "tvrdjava",
    "scena": "Marko poznaje očinu sablju"
@@ -2646,7 +2841,7 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "updatePlows · game.js:2384"
+    "updatePlows · game.js:2514"
    ],
    "nivo": "oranje",
    "scena": "Oranje Markovo i strela"
@@ -2658,7 +2853,7 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "updatePlows · game.js:2385"
+    "updatePlows · game.js:2515"
    ],
    "nivo": "oranje",
    "scena": "Oranje Markovo i strela"
@@ -2670,7 +2865,7 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "updatePlows · game.js:2387"
+    "updatePlows · game.js:2517"
    ],
    "nivo": "oranje",
    "scena": "Oranje Markovo i strela"
@@ -2682,7 +2877,7 @@
    "kat": "savet",
    "izvor": "speak",
    "mesta": [
-    "akindzijaTick · game.js:2464"
+    "akindzijaTick · game.js:2594"
    ],
    "nivo": "sve",
    "scena": "Saveti i uputstva"
@@ -2694,7 +2889,7 @@
    "kat": "savet",
    "izvor": "speak",
    "mesta": [
-    "kopljanikTick · game.js:2473"
+    "kopljanikTick · game.js:2603"
    ],
    "nivo": "sve",
    "scena": "Saveti i uputstva"
@@ -2706,7 +2901,7 @@
    "kat": "savet",
    "izvor": "speak",
    "mesta": [
-    "kisaStrela · game.js:2484"
+    "kisaStrela · game.js:2614"
    ],
    "nivo": "sve",
    "scena": "Saveti i uputstva"
@@ -2718,7 +2913,7 @@
    "kat": "savet",
    "izvor": "speak",
    "mesta": [
-    "varkaKraj · game.js:2496"
+    "varkaKraj · game.js:2626"
    ],
    "nivo": "sve",
    "scena": "Saveti i uputstva"
@@ -2730,7 +2925,7 @@
    "kat": "savet",
    "izvor": "speak",
    "mesta": [
-    "updateTraps · game.js:2968"
+    "updateTraps · game.js:3160"
    ],
    "nivo": "sve",
    "scena": "Saveti i uputstva"
@@ -2742,7 +2937,7 @@
    "kat": "savet",
    "izvor": "speak",
    "mesta": [
-    "updateTraps · game.js:2968"
+    "updateTraps · game.js:3160"
    ],
    "nivo": "sve",
    "scena": "Saveti i uputstva"
@@ -2754,22 +2949,46 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateSan · game.js:3178"
+    "updateSan · game.js:3370"
    ],
    "nivo": "san",
    "scena": "Četiri odaje sna"
   },
   {
+   "id": "dc3860412b9",
+   "who": "GUSLAR",
+   "text": "Ispadoše Arapove sluge da pod Markom dobra konja prime; a kad blizu ugledaše Marka, ne smedoše pred Marka izići: beže sluge pod šator Arapu, pa se kriju za Arapa sluge, pokrivaju sablje japundžeti, da im Marko ne vidi sabalja.",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "updateAvlija · game.js:3488"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d9575a451aa",
+   "who": "MARKO",
+   "text": "„Hodaj, Šaro, i sam po avliji, a ja idem pod šator Arapu; nahodi se šatoru na vrati, ako b’ meni do nevolje bilo.”",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "updateAvlija · game.js:3492"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
    "id": "d358c20c0ab",
    "who": "GUSLAR",
    "text": "Marko s’ maši rukom u džepove, pred Arapa tri dukata baci: „Veruj mene, više nemam blaga!” Ciknu Arap kao zmija ljuta: „U mene, kujo, veresije nema!”",
-   "kat": "pripovedanje",
+   "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "kosovkaArap · game.js:3215"
+    "updateAvlija · game.js:3503"
    ],
-   "nivo": "rusevine",
-   "scena": "Kosovka devojka i svadbarina"
+   "nivo": "sve",
+   "scena": "Ostalo"
   },
   {
    "id": "df4c9000b0f",
@@ -2778,23 +2997,132 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "kosovkaArap · game.js:3216"
+    "updateAvlija · game.js:3510"
    ],
    "napomena": "mešovito: priča + citat",
-   "nivo": "rusevine",
-   "scena": "Kosovka devojka i svadbarina"
+   "nivo": "sve",
+   "scena": "Ostalo"
   },
   {
-   "id": "dd851e36d10",
-   "who": "GUSLAR",
-   "text": "„Pa ga pere vodom studenovom, pričešćuje vinom crvenijem.” Kosovka devojka poji Marka.",
-   "kat": "pripovedanje",
+   "id": "dd3f4345d88",
+   "who": "ARAPIN",
+   "text": "„Ne šalim se, već od zbilje bijem!”",
+   "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "updateKosovka · game.js:3228"
+    "updateAvlija · game.js:3510"
    ],
-   "nivo": "rusevine",
-   "scena": "Kosovka devojka i svadbarina"
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d68c3a3c898",
+   "who": "MARKO",
+   "text": "„A kad, more, ti od zbilje biješ, i ja imam nešto buzdovana, da te kucnem tri-četiri puta; pa ćem’ onda na polje izići i iznova mejdan započeti.”",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "updateAvlija · game.js:3511"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d8fc2d59d1b",
+   "who": "GUSLAR",
+   "text": "Trže Marko sablju od pojasa, pak zaredi Arapove sluge.",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "updateSluge · game.js:3562"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d945e71ee84",
+   "who": "GUSLAR",
+   "text": "Sve s avlije poskidao glave, sedamdeset i sedam junaka, Kosovaca tužnih đuvegija.",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "useKolci · game.js:3574"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d1bccb3e0b1",
+   "who": "GUSLAR",
+   "text": "Arapovo blago pokupio.",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "useArapBlago · game.js:3583"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d9aeb30a2d9",
+   "who": "GUSLAR",
+   "text": "Sve s avlije poskidao glave, pa je glave sahranio lepo, da j’ ne kljuju orli i gavrani.",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "useGroblje · game.js:3594"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d205f7b3a0f",
+   "who": "GUSLAR",
+   "text": "Pa avliju pustu nakitio, nakiti je arapskim glavama.",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "updateGroblje · game.js:3599"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "db22350dcc0",
+   "who": "TELALI",
+   "text": "„Gdi devojka ima za udaju, neka traži sebi gospodara, nek s’ udaje dok je za mladosti; a gdi junak ima za ženidbu, nek se ženi, neka ljubu traži: odsad više nema svadbarine, Marko za sve svadbarinu plati!”",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "useTelali · game.js:3611"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d8652c8b4ce",
+   "who": "GUSLAR",
+   "text": "A četiri ne hte pogubiti, već ih Marko ostavi za pravdu, koj’ će svakom pravo kazivati kako j’ bilo Arapu i Marku.",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "updateTelali · game.js:3613"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d9dfd0b953b",
+   "who": "NAROD",
+   "text": "Sve povika malo i veliko: „Bog da živi Kraljevića Marka, koji zemlju od zla izbavio, koji satre zemlji zulumćara; prosta m’ bila i duša i telo!”",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "updateTelali · game.js:3616"
+   ],
+   "napomena": "mešovito: priča + citat",
+   "nivo": "sve",
+   "scena": "Ostalo"
   },
   {
    "id": "dae5bf53c7b",
@@ -2803,7 +3131,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateVaradin · game.js:3251"
+    "updateVaradin · game.js:3659"
    ],
    "nivo": "prevoj",
    "scena": "Marko i Vuča dženeral (Varadin)"
@@ -2815,7 +3143,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateVaradin · game.js:3263"
+    "updateVaradin · game.js:3672"
    ],
    "nivo": "prevoj",
    "scena": "Marko i Vuča dženeral (Varadin)"
@@ -2827,7 +3155,7 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "updateVaradin · game.js:3267"
+    "updateVaradin · game.js:3676"
    ],
    "napomena": "mešovito: priča + citat",
    "nivo": "prevoj",
@@ -2840,7 +3168,7 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "updateVaradin · game.js:3268"
+    "updateVaradin · game.js:3677"
    ],
    "nivo": "prevoj",
    "scena": "Marko i Vuča dženeral (Varadin)"
@@ -2852,7 +3180,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateVaradin · game.js:3274"
+    "updateVaradin · game.js:3684"
    ],
    "nivo": "prevoj",
    "scena": "Marko i Vuča dženeral (Varadin)"
@@ -2864,7 +3192,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateVaradin · game.js:3276"
+    "updateVaradin · game.js:3686"
    ],
    "nivo": "prevoj",
    "scena": "Marko i Vuča dženeral (Varadin)"
@@ -2876,7 +3204,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateVaradin · game.js:3279"
+    "updateVaradin · game.js:3689"
    ],
    "nivo": "prevoj",
    "scena": "Marko i Vuča dženeral (Varadin)"
@@ -2888,19 +3216,44 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "updateVaradin · game.js:3282"
+    "updateVaradin · game.js:3692"
    ],
    "nivo": "prevoj",
    "scena": "Marko i Vuča dženeral (Varadin)"
   },
   {
-   "id": "d68d901d1e4",
+   "id": "db24caa0f06",
    "who": "GUSLAR",
-   "text": "Pobježe mu Vuča dženerale na tankoj bedeviji. Ljuljnu Marko tešku topuzinu, pa je pušta za njim preko polja: udari ga sapom od topuza, pade Vuča u zelenu travu. Sveza Vuči ruke naopako, pa odvede obojicu u Prilip.",
+   "text": "Pobježe mu Vuča dženerale na svojoj tankoj bedeviji: brza mu je pusta bedevija, šćaše uteći gradu Varadinu. Poćera ga na Šarinu Marko!",
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateVaradin · game.js:3286"
+    "updateVaradin · game.js:3696"
+   ],
+   "nivo": "prevoj",
+   "scena": "Marko i Vuča dženeral (Varadin)"
+  },
+  {
+   "id": "d53f0fdaf59",
+   "who": "GUSLAR",
+   "text": "Ljuljnu Marko tešku topuzinu, pa je pušta za njim preko polja: udari ga sapom od topuza, pade Vuča u zelenu travu. Sveza Vuči ruke naopako, pa odvede obojicu u Prilip.",
+   "kat": "pripovedanje",
+   "izvor": "speak",
+   "mesta": [
+    "updateVaradin · game.js:3696",
+    "updateVaradin · game.js:3698"
+   ],
+   "nivo": "prevoj",
+   "scena": "Marko i Vuča dženeral (Varadin)"
+  },
+  {
+   "id": "d2caeb65cab",
+   "who": "GUSLAR",
+   "text": "Knjigu piše dženeralovica: „Ne gubi mi Vuče dženerala i mojega sina Velimira; išti, Marko, što je tebe drago!” A Marko njojzi: „Pusti mene do tri pobratima, i podaj im tri tovara blaga.”",
+   "kat": "pripovedanje",
+   "izvor": "speak",
+   "mesta": [
+    "updateVaradin · game.js:3702"
    ],
    "nivo": "prevoj",
    "scena": "Marko i Vuča dženeral (Varadin)"
@@ -2912,7 +3265,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateVaradin · game.js:3288"
+    "updateVaradin · game.js:3704"
    ],
    "nivo": "prevoj",
    "scena": "Marko i Vuča dženeral (Varadin)"
@@ -2924,10 +3277,326 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "updateVaradin · game.js:3289"
+    "updateVaradin · game.js:3705"
    ],
    "nivo": "prevoj",
    "scena": "Marko i Vuča dženeral (Varadin)"
+  },
+  {
+   "id": "d2e53ee8ede",
+   "who": "GUSLAR",
+   "text": "Na junaku rana sedamnaest, na junaku čudno odijelo. „Kod mene su tri ćemera blaga, u svakome po trista dukata: ja ću jedan tebe pokloniti, drugi tvome bratu Mustaf-agi, a treći ću sebe ostaviti, da ja vidam moje grdne rane.”",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "updateMarica · game.js:3771"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "dd1cc06b2c9",
+   "who": "STARI KALUĐER",
+   "text": "„Hvala tebe, Kraljeviću Marko! Svega imaš u bijelu dvoru, još da imaš ribe od Orida!”",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "updateSlava · game.js:3869"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d9eed3a4939",
+   "who": "MARKO",
+   "text": "„Toči vino, Bogosave slugo! Redom čaše oko sovre daji, nemoj koga preskočiti, slugo!”",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "updateSlava · game.js:3870"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "ddcc7e0d4a9",
+   "who": "MAJKA JEVROSIMA",
+   "text": "„Ja moj sinko, Kraljeviću Marko, nemoj nosit ništa od oružja: ti se jesi krvi naučio, učinićeš krvcu o prazniku.”",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "updateSlava · game.js:3872"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d800b3d5c4e",
+   "who": "GUSLAR",
+   "text": "Marko sjede piti mrko vino, a nazdravlja Đemu Brđaninu: nazdravlja mu, ali mu ne daje.",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "useOkuj · game.js:3888"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d367b88481c",
+   "who": "GUSLAR",
+   "text": "Kad pogleda Đemo Brđanine više sebe Marka Kraljevića, a na vratu sindžir, gvožđe teško, on poteže rukam i nogama: popucuju ruke iz ramena, popucuju noge iz koljena; al’ se tvrdo gvožđe uhvatilo.",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "updateOkuj · game.js:3891"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "dc6ec518364",
+   "who": "GUSLAR",
+   "text": "Marko njima tri tovara vrati, što su dali Đemu Brđaninu.",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "useVrati · game.js:3901"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d527a68db22",
+   "who": "GUSLAR",
+   "text": "„Bogom brate, Kraljeviću Marko, objesi nam Đema Brđanina, evo tebe tri tovara blaga.”",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "updateVrati · game.js:3906"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "da5808b3c55",
+   "who": "GUSLAR",
+   "text": "Kod Orida načini vješala, i objesi Đema Brđanina.",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "updateVrati · game.js:3908"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d10b580a1f0",
+   "who": "GUSLAR",
+   "text": "Pođe Marko malo unapredak, pa on nađe jezer-vodu ladnu i na vodi uspavanu vilu.",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "updateJezerce · game.js:3963"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d83eb63e4b9",
+   "who": "GUSLAR",
+   "text": "Pusti vezir svojega sokola da uhvati utvu zlatokrilu; ona mu se ne da ni gledati, već se diže nebu pod oblake. Soko pade na jelu zelenu.",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "updateJezero · game.js:4008"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d5646e19888",
+   "who": "MARKO",
+   "text": "„Je li testir, Murate vezire, da ja pustim mojega sokola da uhvati utvu zlatokrilu?”",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "updateJezero · game.js:4015"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "db5e2ccf51f",
+   "who": "MURAT VEZIR",
+   "text": "„Jeste testir, zašto nije, Marko!”",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "updateJezero · game.js:4015"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d9d1e87c3e5",
+   "who": "GUSLAR",
+   "text": "Kad to viđe Murate vezire, vrlo mu se žao učinilo: uze Markova sokola, te ga ud’ri o jelu zelenu i prebi mu ono desno krilo, pa obrnu kroz goru zelenu sa svojijeh dvanaest delija.",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "updateJezero · game.js:4020"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d0d91511f0e",
+   "who": "GUSLAR",
+   "text": "Marko igra kolom uz kadune, Marko paše sablju okovanu, Marko nosi zelenu dolamu, Marko pije uz ramazan vino, još nagoni odže i adžije da i oni s njime piju vino.",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "jasakPrekrsen · game.js:4085"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "dfc5ceddbbe",
+   "who": "ČAUŠ",
+   "text": "Car Sulejman jasak učinio: da s’ ne pije uz ramazan vino, da s’ ne nose zelene dolame, da s’ ne pašu sablje okovane, da s’ ne igra kolom uz kadune.",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "updateJasak · game.js:4093"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d41a69f41cd",
+   "who": "DVA MLADA ČAUŠA",
+   "text": "Kad je care razumeo reči, on pošilje dva svoja čauša. Kad dođoše Kraljeviću Marku, ali Marko pod šatorom pije, pred njim kupa od dvanaest oka: „Da čuješ li, Kraljeviću Marko! Tebe care na divan zaziva.”",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "updateKupa · game.js:4159",
+    "updateBacve · game.js:5671"
+   ],
+   "napomena": "mešovito: priča + citat",
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d282c048b71",
+   "who": "GUSLAR",
+   "text": "Rasrdi se Kraljeviću Marko, pak dovati onu kupu s vinom, pa udara careva čauša: pršte kupa, a pršte i glava, i proli se i krvca i vino.",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "updateKupa · game.js:4161",
+    "updateBacve · game.js:5675"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d2e37243bdd",
+   "who": "GUSLAR",
+   "text": "Car se maša rukom u džepove, on izvadi stotinu dukata, pa i daje Kraljeviću Marku: „Idi, Marko, te se napij vina.”",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "updateKupa · game.js:4167",
+    "updateBacve · game.js:5677"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d620b55e2ad",
+   "who": "GUSLAR",
+   "text": "Pa odatle poklopi Šarina. Za Dunavom skela dogodi se.",
+   "kat": "pripovedanje",
+   "izvor": "speak",
+   "mesta": [
+    "useDunav · game.js:4198"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d866a2770a4",
+   "who": "GUSLAR",
+   "text": "Dvaput Marko skeledžiju viknu, pa ga više ni čekati ne šće, već naćera Šarca na Dunavo.",
+   "kat": "pripovedanje",
+   "izvor": "speak",
+   "mesta": [
+    "useDunav · game.js:4200"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "ded55609bac",
+   "who": "GUSLAR",
+   "text": "Kad je bio pokraj Biograda, uvrati se, te se napi vina.",
+   "kat": "pripovedanje",
+   "izvor": "speak",
+   "mesta": [
+    "updateDunav · game.js:4209"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "da9258707f6",
+   "who": "GUSLAR",
+   "text": "Pa uzima od tavnice ključe, te otvori prokletu tavnicu, i izvadi tri vojvode mlade.",
+   "kat": "pripovedanje",
+   "izvor": "speak",
+   "mesta": [
+    "useTamnica · game.js:4247"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d9dc17ee7e9",
+   "who": "GUSLAR",
+   "text": "Cvili junak Miloš od Pocerja, privlači se na pendžer tavnici. Otvori tamnicu Vučinim ključima.",
+   "kat": "pripovedanje",
+   "izvor": "speak",
+   "mesta": [
+    "updateTamnica · game.js:4251"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d98f8b17d74",
+   "who": "GUSLAR",
+   "text": "Cvili Miloš, kako ljuta guja, privlači se na pendžer tavnici, te on gleda junak po sokaci, ne bi l’ koga znana opazio.",
+   "kat": "pripovedanje",
+   "izvor": "speak",
+   "mesta": [
+    "updateTamnica · game.js:4251"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "dd3146207d3",
+   "who": "GUSLAR",
+   "text": "A vojvode dijeliše blago, pa se rujna nakitiše vina, i u b’jelo izljubiše lice, svaki Marka u bijelu ruku.",
+   "kat": "pripovedanje",
+   "izvor": "speak",
+   "mesta": [
+    "updateTamnica · game.js:4253"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
   },
   {
    "id": "dc0ab17f723",
@@ -2936,7 +3605,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateMehana · game.js:3317"
+    "updateMehana · game.js:4298"
    ],
    "nivo": "reka",
    "scena": "Marko i Filip Madžarin"
@@ -2948,7 +3617,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateMehana · game.js:3325"
+    "updateMehana · game.js:4306"
    ],
    "nivo": "reka",
    "scena": "Marko i Filip Madžarin"
@@ -2960,7 +3629,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateMehana · game.js:3329"
+    "updateMehana · game.js:4310"
    ],
    "nivo": "reka",
    "scena": "Marko i Filip Madžarin"
@@ -2972,7 +3641,7 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "updateMehana · game.js:3332"
+    "updateMehana · game.js:4313"
    ],
    "napomena": "mešovito: priča + citat",
    "nivo": "reka",
@@ -2985,7 +3654,7 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "updateMehana · game.js:3333"
+    "updateMehana · game.js:4314"
    ],
    "nivo": "reka",
    "scena": "Marko i Filip Madžarin"
@@ -2997,7 +3666,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateMehana · game.js:3336"
+    "updateMehana · game.js:4317"
    ],
    "nivo": "reka",
    "scena": "Marko i Filip Madžarin"
@@ -3009,7 +3678,7 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "updateMehana · game.js:3340"
+    "updateMehana · game.js:4321"
    ],
    "napomena": "mešovito: priča + citat",
    "nivo": "reka",
@@ -3022,7 +3691,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateMehana · game.js:3344"
+    "updateMehana · game.js:4325"
    ],
    "nivo": "reka",
    "scena": "Marko i Filip Madžarin"
@@ -3034,19 +3703,31 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "filipPao · game.js:3351"
+    "filipPao · game.js:4332"
    ],
    "nivo": "reka",
    "scena": "Marko i Filip Madžarin"
   },
   {
-   "id": "dbabff3d9c9",
+   "id": "d1d03b2488a",
    "who": "GUSLAR",
-   "text": "Slavi Marko svetoga Đorđija, a fali mu ribe od Orida. Po majčinoj reči ode bez oružja. Na ćupriji ga srete Đemo Brđanine, topuzinu baca u oblake: „Bogami ću Marka objesiti baš o vratim’ bijela Prilipa!”",
-   "kat": "pripovedanje",
+   "text": "Kad je bio vodi na ćupriju, al’ eto ti jednoga junaka: na doratu noge prekrstio, topuzinu baca u oblake, dočekuje u bijele ruke.",
+   "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "updateOkovi · game.js:3382"
+    "updateOkovi · game.js:4363"
+   ],
+   "nivo": "klisura",
+   "scena": "Marko i Đemo Brđanin: okovi i mehana"
+  },
+  {
+   "id": "dcc3dd7cc9c",
+   "who": "ĐEMO BRĐANIN",
+   "text": "„Ako Bog da i sreća junačka, sovra će mu u krv ogreznuti: Boga mi ću njega objesiti baš o vratim’ bijela Prilipa; davno mi je brata pogubio, pogubio Musu Kesedžiju.”",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "updateOkovi · game.js:4364"
    ],
    "nivo": "klisura",
    "scena": "Marko i Đemo Brđanin: okovi i mehana"
@@ -3058,7 +3739,7 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "updateOkovi · game.js:3389"
+    "updateOkovi · game.js:4374"
    ],
    "nivo": "klisura",
    "scena": "Marko i Đemo Brđanin: okovi i mehana"
@@ -3070,7 +3751,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateOkovi · game.js:3392"
+    "updateOkovi · game.js:4377"
    ],
    "nivo": "klisura",
    "scena": "Marko i Đemo Brđanin: okovi i mehana"
@@ -3082,7 +3763,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateOkovi · game.js:3402"
+    "updateOkovi · game.js:4387"
    ],
    "nivo": "klisura",
    "scena": "Marko i Đemo Brđanin: okovi i mehana"
@@ -3094,7 +3775,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateOkovi · game.js:3402"
+    "updateOkovi · game.js:4387"
    ],
    "nivo": "klisura",
    "scena": "Marko i Đemo Brđanin: okovi i mehana"
@@ -3106,7 +3787,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateOkovi · game.js:3402"
+    "updateOkovi · game.js:4387"
    ],
    "nivo": "klisura",
    "scena": "Marko i Đemo Brđanin: okovi i mehana"
@@ -3118,7 +3799,7 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "updateOkovi · game.js:3404"
+    "updateOkovi · game.js:4389"
    ],
    "nivo": "klisura",
    "scena": "Marko i Đemo Brđanin: okovi i mehana"
@@ -3130,7 +3811,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateOkovi · game.js:3406"
+    "updateOkovi · game.js:4391"
    ],
    "nivo": "klisura",
    "scena": "Marko i Đemo Brđanin: okovi i mehana"
@@ -3142,7 +3823,7 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "updateOkovi · game.js:3409"
+    "updateOkovi · game.js:4394"
    ],
    "nivo": "klisura",
    "scena": "Marko i Đemo Brđanin: okovi i mehana"
@@ -3154,7 +3835,7 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "updateOkovi · game.js:3410"
+    "updateOkovi · game.js:4395"
    ],
    "napomena": "mešovito: priča + citat",
    "nivo": "klisura",
@@ -3167,19 +3848,19 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateOkovi · game.js:3411"
+    "updateOkovi · game.js:4396"
    ],
    "nivo": "klisura",
    "scena": "Marko i Đemo Brđanin: okovi i mehana"
   },
   {
-   "id": "d9c2fce0761",
+   "id": "dbc47715a76",
    "who": "GUSLAR",
-   "text": "Skoči Janja na noge lagane, na svom pobru gvožđe otvaraše. Marko uze topuz natrag. A Đemo se trže iz sna, pokida se i uteče kroz klisuru, na megdan.",
-   "kat": "pripovedanje",
+   "text": "Skoči Janja na noge lagane, na svom pobru gvožđe otvaraše, a na Đema Marko udaraše.",
+   "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "updateOkovi · game.js:3414"
+    "updateOkovi · game.js:4399"
    ],
    "nivo": "klisura",
    "scena": "Marko i Đemo Brđanin: okovi i mehana"
@@ -3191,7 +3872,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateSabljaPesma · game.js:3460"
+    "updateSabljaPesma · game.js:4449"
    ],
    "nivo": "tvrdjava",
    "scena": "Marko poznaje očinu sablju"
@@ -3203,7 +3884,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateSabljaPesma · game.js:3461"
+    "updateSabljaPesma · game.js:4450"
    ],
    "nivo": "tvrdjava",
    "scena": "Marko poznaje očinu sablju"
@@ -3215,7 +3896,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "crkvaBeg · game.js:3477"
+    "crkvaBeg · game.js:4466"
    ],
    "nivo": "manastir",
    "scena": "Uroš i Mrnjavčevići (Samodreža)"
@@ -3227,7 +3908,7 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "updateCrkva · game.js:3490"
+    "updateCrkva · game.js:4479"
    ],
    "napomena": "mešovito: priča + citat",
    "nivo": "manastir",
@@ -3240,7 +3921,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateCrkva · game.js:3496"
+    "updateCrkva · game.js:4485"
    ],
    "nivo": "manastir",
    "scena": "Uroš i Mrnjavčevići (Samodreža)"
@@ -3252,7 +3933,7 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "updateCrkva · game.js:3498"
+    "updateCrkva · game.js:4487"
    ],
    "napomena": "mešovito: priča + citat",
    "nivo": "manastir",
@@ -3265,7 +3946,7 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "updateCrkva · game.js:3499"
+    "updateCrkva · game.js:4488"
    ],
    "napomena": "mešovito: priča + citat",
    "nivo": "manastir",
@@ -3278,7 +3959,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "useVasar · game.js:3563"
+    "useVasar · game.js:4552"
    ],
    "nivo": "selo",
    "scena": "Vašar konja"
@@ -3290,7 +3971,7 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "useVasar · game.js:3568"
+    "useVasar · game.js:4557"
    ],
    "napomena": "mešovito: priča + citat",
    "nivo": "selo",
@@ -3303,19 +3984,19 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "useVasar · game.js:3570"
+    "useVasar · game.js:4559"
    ],
    "nivo": "selo",
    "scena": "Vašar konja"
   },
   {
-   "id": "d7ae1b800a3",
+   "id": "dcee49ee237",
    "who": "KONJUŠAR",
-   "text": "Vašar konja u Kosovskom selu. „Biraj, Marko, konja koji će te nositi: uhvati ga za rep (E) i zamahni. Koji se ne pomakne, taj je tvoj.”",
-   "kat": "uputstvo",
+   "text": "Vašar konja u Kosovskom selu. „Biraj, Marko, konja koji će te nositi: uhvati ga za rep i zamahni. Koji se ne pomakne, taj je tvoj.”",
+   "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "updateVasar · game.js:3573"
+    "updateVasar · game.js:4562"
    ],
    "napomena": "mešovito: priča + citat",
    "nivo": "selo",
@@ -3328,7 +4009,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateVasar · game.js:3579"
+    "updateVasar · game.js:4570"
    ],
    "nivo": "selo",
    "scena": "Vašar konja"
@@ -3340,7 +4021,7 @@
    "kat": "uputstvo",
    "izvor": "speak",
    "mesta": [
-    "usePotera · game.js:3612"
+    "usePotera · game.js:4604"
    ],
    "nivo": "suma",
    "scena": "Marko i vila (Miroč)"
@@ -3352,7 +4033,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updatePotera · game.js:3616"
+    "updatePotera · game.js:4608"
    ],
    "nivo": "suma",
    "scena": "Marko i vila (Miroč)"
@@ -3364,7 +4045,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updatePotera · game.js:3624"
+    "updatePotera · game.js:4616"
    ],
    "nivo": "suma",
    "scena": "Marko i vila (Miroč)"
@@ -3376,7 +4057,7 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "updateJahanje · game.js:3704"
+    "updateJahanje · game.js:4705"
    ],
    "nivo": "suma",
    "scena": "Marko i vila (Miroč)"
@@ -3388,7 +4069,7 @@
    "kat": "uputstvo",
    "izvor": "speak",
    "mesta": [
-    "pesmaPeva · game.js:3732"
+    "pesmaPeva · game.js:4733"
    ],
    "nivo": "suma",
    "scena": "Marko i vila (Miroč)"
@@ -3400,7 +4081,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "pvStreleTick · game.js:3756"
+    "pvStreleTick · game.js:4757"
    ],
    "nivo": "suma",
    "scena": "Marko i vila (Miroč)"
@@ -3412,7 +4093,7 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "pvStreleTick · game.js:3763"
+    "pvStreleTick · game.js:4764"
    ],
    "nivo": "suma",
    "scena": "Marko i vila (Miroč)"
@@ -3424,7 +4105,7 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "pvStreleTick · game.js:3767"
+    "pvStreleTick · game.js:4768"
    ],
    "nivo": "suma",
    "scena": "Marko i vila (Miroč)"
@@ -3436,7 +4117,7 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "pvStreleTick · game.js:3768"
+    "pvStreleTick · game.js:4769"
    ],
    "nivo": "suma",
    "scena": "Marko i vila (Miroč)"
@@ -3448,7 +4129,7 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "pvBije · game.js:3776"
+    "pvBije · game.js:4781"
    ],
    "nivo": "suma",
    "scena": "Marko i vila (Miroč)"
@@ -3460,7 +4141,7 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "pvBije · game.js:3776"
+    "pvBije · game.js:4781"
    ],
    "nivo": "suma",
    "scena": "Marko i vila (Miroč)"
@@ -3472,7 +4153,7 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "pvBije · game.js:3776"
+    "pvBije · game.js:4781"
    ],
    "nivo": "suma",
    "scena": "Marko i vila (Miroč)"
@@ -3484,7 +4165,7 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "pvBije · game.js:3779"
+    "pvBije · game.js:4784"
    ],
    "nivo": "suma",
    "scena": "Marko i vila (Miroč)"
@@ -3496,7 +4177,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "pvBije · game.js:3780"
+    "pvBije · game.js:4785"
    ],
    "nivo": "suma",
    "scena": "Marko i vila (Miroč)"
@@ -3508,7 +4189,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "pvBiljeTick · game.js:3794"
+    "pvBiljeTick · game.js:4799"
    ],
    "nivo": "suma",
    "scena": "Marko i vila (Miroč)"
@@ -3520,7 +4201,7 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "pvBiljeTick · game.js:3796"
+    "pvBiljeTick · game.js:4801"
    ],
    "nivo": "suma",
    "scena": "Marko i vila (Miroč)"
@@ -3532,7 +4213,7 @@
    "kat": "dijalog",
    "izvor": "speak",
    "mesta": [
-    "pvBiljeTick · game.js:3798"
+    "pvBiljeTick · game.js:4803"
    ],
    "nivo": "suma",
    "scena": "Marko i vila (Miroč)"
@@ -3544,7 +4225,7 @@
    "kat": "uputstvo",
    "izvor": "speak",
    "mesta": [
-    "pvBiljeTick · game.js:3813"
+    "pvBiljeTick · game.js:4818"
    ],
    "nivo": "suma",
    "scena": "Marko i vila (Miroč)"
@@ -3556,7 +4237,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "pvLeciTick · game.js:3824"
+    "pvLeciTick · game.js:4829"
    ],
    "nivo": "suma",
    "scena": "Marko i vila (Miroč)"
@@ -3568,7 +4249,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "pvLeciTick · game.js:3829"
+    "pvLeciTick · game.js:4834"
    ],
    "nivo": "suma",
    "scena": "Marko i vila (Miroč)"
@@ -3580,7 +4261,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "pvTrka · game.js:3910"
+    "pvTrka · game.js:4923"
    ],
    "nivo": "suma",
    "scena": "Marko i vila (Miroč)"
@@ -3592,7 +4273,7 @@
    "kat": "uputstvo",
    "izvor": "speak",
    "mesta": [
-    "pvTrka · game.js:3911"
+    "pvTrka · game.js:4924"
    ],
    "nivo": "suma",
    "scena": "Marko i vila (Miroč)"
@@ -3604,7 +4285,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "presudaBlagoslov · game.js:3930"
+    "presudaBlagoslov · game.js:4943"
    ],
    "nivo": "manastir",
    "scena": "Uroš i Mrnjavčevići (Samodreža)"
@@ -3616,7 +4297,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "presudaBlagoslov · game.js:3931"
+    "presudaBlagoslov · game.js:4944"
    ],
    "nivo": "manastir",
    "scena": "Uroš i Mrnjavčevići (Samodreža)"
@@ -3628,7 +4309,7 @@
    "kat": "uputstvo",
    "izvor": "speak",
    "mesta": [
-    "useStrela · game.js:3949"
+    "useStrela · game.js:4962"
    ],
    "nivo": "oranje",
    "scena": "Oranje Markovo i strela"
@@ -3640,7 +4321,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateStrela · game.js:3952"
+    "updateStrela · game.js:4965"
    ],
    "nivo": "oranje",
    "scena": "Oranje Markovo i strela"
@@ -3652,7 +4333,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateStrela · game.js:3962"
+    "updateStrela · game.js:4975"
    ],
    "nivo": "oranje",
    "scena": "Oranje Markovo i strela"
@@ -3664,7 +4345,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateStrela · game.js:3963"
+    "updateStrela · game.js:4976"
    ],
    "nivo": "oranje",
    "scena": "Oranje Markovo i strela"
@@ -3676,7 +4357,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "usePogled · game.js:3998"
+    "usePogled · game.js:5011"
    ],
    "nivo": "reka",
    "scena": "Pogled popreko"
@@ -3688,7 +4369,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updatePogled · game.js:4000"
+    "updatePogled · game.js:5013"
    ],
    "nivo": "reka",
    "scena": "Pogled popreko"
@@ -3700,7 +4381,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updatePogled · game.js:4006"
+    "updatePogled · game.js:5019"
    ],
    "nivo": "reka",
    "scena": "Pogled popreko"
@@ -3712,7 +4393,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updatePogled · game.js:4008"
+    "updatePogled · game.js:5021"
    ],
    "nivo": "reka",
    "scena": "Pogled popreko"
@@ -3724,19 +4405,31 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "guslarOdbrana · game.js:4201"
+    "guslarOdbrana · game.js:5338"
    ],
    "nivo": "klisura",
    "scena": "Guslari u klisuri"
   },
   {
-   "id": "d2255483415",
+   "id": "d9bdee2c4aa",
+   "who": "MARKO",
+   "text": "„Teško mene i tebe, sokole, lov loveći s Turci bez Srbalja, lov loveći, krivo dijeleći!”",
+   "kat": "dijalog",
+   "izvor": "speak",
+   "mesta": [
+    "sokoSpasen · game.js:5497"
+   ],
+   "nivo": "sve",
+   "scena": "Ostalo"
+  },
+  {
+   "id": "d46a8df5f11",
    "who": "RAVIJOJLA",
-   "text": "Lov lovi vezir Murat sa dvanaest delija, a s njima trinaesti, Kraljević Marko. Po zelenom jezeru plove utve zlatokrile. Ti si Markov soko: leti na A D W S, a obruši se na Space.",
+   "text": "Pusti Marko svojega sokola, on odleće nebu pod oblake. Ti si Markov soko: leti na A D W S, a na utvu zlatokrilu obruši se na Space.",
    "kat": "uputstvo",
    "izvor": "speak",
    "mesta": [
-    "lovStart · game.js:4415"
+    "lovStart · game.js:5552"
    ],
    "nivo": "mocvara",
    "scena": "Ranjeni soko"
@@ -3748,7 +4441,7 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateLov · game.js:4436"
+    "updateLov · game.js:5573"
    ],
    "nivo": "mocvara",
    "scena": "Ranjeni soko"
@@ -3760,71 +4453,10 @@
    "kat": "pripovedanje",
    "izvor": "speak",
    "mesta": [
-    "updateLov · game.js:4450"
+    "updateLov · game.js:5589"
    ],
    "nivo": "mocvara",
    "scena": "Ranjeni soko"
-  },
-  {
-   "id": "d0d91511f0e",
-   "who": "GUSLAR",
-   "text": "Marko igra kolom uz kadune, Marko paše sablju okovanu, Marko nosi zelenu dolamu, Marko pije uz ramazan vino, još nagoni odže i adžije da i oni s njime piju vino.",
-   "kat": "pripovedanje",
-   "izvor": "speak",
-   "mesta": [
-    "useBacva · game.js:4522"
-   ],
-   "nivo": "podrum",
-   "scena": "Marko pije uz ramazan vino"
-  },
-  {
-   "id": "dfc5ceddbbe",
-   "who": "ČAUŠ",
-   "text": "Car Sulejman jasak učinio: da s’ ne pije uz ramazan vino, da s’ ne nose zelene dolame, da s’ ne pašu sablje okovane, da s’ ne igra kolom uz kadune.",
-   "kat": "dijalog",
-   "izvor": "speak",
-   "mesta": [
-    "updateBacve · game.js:4528"
-   ],
-   "nivo": "podrum",
-   "scena": "Marko pije uz ramazan vino"
-  },
-  {
-   "id": "d41a69f41cd",
-   "who": "DVA MLADA ČAUŠA",
-   "text": "Kad je care razumeo reči, on pošilje dva svoja čauša. Kad dođoše Kraljeviću Marku, ali Marko pod šatorom pije, pred njim kupa od dvanaest oka: „Da čuješ li, Kraljeviću Marko! Tebe care na divan zaziva.”",
-   "kat": "dijalog",
-   "izvor": "speak",
-   "mesta": [
-    "updateBacve · game.js:4532"
-   ],
-   "napomena": "mešovito: priča + citat",
-   "nivo": "podrum",
-   "scena": "Marko pije uz ramazan vino"
-  },
-  {
-   "id": "d282c048b71",
-   "who": "GUSLAR",
-   "text": "Rasrdi se Kraljeviću Marko, pak dovati onu kupu s vinom, pa udara careva čauša: pršte kupa, a pršte i glava, i proli se i krvca i vino.",
-   "kat": "pripovedanje",
-   "izvor": "speak",
-   "mesta": [
-    "updateBacve · game.js:4536"
-   ],
-   "nivo": "podrum",
-   "scena": "Marko pije uz ramazan vino"
-  },
-  {
-   "id": "d2e37243bdd",
-   "who": "GUSLAR",
-   "text": "Car se maša rukom u džepove, on izvadi stotinu dukata, pa i daje Kraljeviću Marku: „Idi, Marko, te se napij vina.”",
-   "kat": "pripovedanje",
-   "izvor": "speak",
-   "mesta": [
-    "updateBacve · game.js:4538"
-   ],
-   "nivo": "podrum",
-   "scena": "Marko pije uz ramazan vino"
   },
   {
    "id": "df3bc2b7c08",
@@ -3833,7 +4465,7 @@
    "kat": "uputstvo",
    "izvor": "speak",
    "mesta": [
-    "throwSpear · game.js:4727"
+    "throwSpear · game.js:5899"
    ],
    "nivo": "sve",
    "scena": "Saveti i uputstva"
@@ -3845,7 +4477,7 @@
    "kat": "uputstvo",
    "izvor": "speak",
    "mesta": [
-    "megdanHint · game.js:4839"
+    "megdanHint · game.js:6052"
    ],
    "nivo": "sve",
    "scena": "Saveti i uputstva"
@@ -3857,7 +4489,7 @@
    "kat": "uputstvo",
    "izvor": "speak",
    "mesta": [
-    "updatePuzzles · game.js:5469"
+    "updatePuzzles · game.js:6691"
    ],
    "nivo": "sve",
    "scena": "Saveti i uputstva"
@@ -3869,7 +4501,7 @@
    "kat": "samo za razvoj",
    "izvor": "speak",
    "mesta": [
-    "novoGo · game.js:6245"
+    "novoGo · game.js:7537"
    ],
    "nivo": "razvoj",
    "scena": "prečice ?novo="
@@ -3881,7 +4513,7 @@
    "kat": "samo za razvoj",
    "izvor": "speak",
    "mesta": [
-    "novoGo · game.js:6246"
+    "novoGo · game.js:7538"
    ],
    "nivo": "razvoj",
    "scena": "prečice ?novo="
@@ -3893,7 +4525,7 @@
    "kat": "samo za razvoj",
    "izvor": "speak",
    "mesta": [
-    "novoGo · game.js:6247"
+    "novoGo · game.js:7539"
    ],
    "nivo": "razvoj",
    "scena": "prečice ?novo="
@@ -3905,7 +4537,7 @@
    "kat": "samo za razvoj",
    "izvor": "speak",
    "mesta": [
-    "novoGo · game.js:6248"
+    "novoGo · game.js:7540"
    ],
    "nivo": "razvoj",
    "scena": "prečice ?novo="
@@ -3917,7 +4549,7 @@
    "kat": "samo za razvoj",
    "izvor": "speak",
    "mesta": [
-    "novoGo · game.js:6249"
+    "novoGo · game.js:7541"
    ],
    "nivo": "razvoj",
    "scena": "prečice ?novo="
@@ -3929,7 +4561,7 @@
    "kat": "samo za razvoj",
    "izvor": "speak",
    "mesta": [
-    "novoGo · game.js:6251"
+    "novoGo · game.js:7543"
    ],
    "nivo": "razvoj",
    "scena": "prečice ?novo="
@@ -3941,7 +4573,7 @@
    "kat": "samo za razvoj",
    "izvor": "speak",
    "mesta": [
-    "novoGo · game.js:6255"
+    "novoGo · game.js:7547"
    ],
    "nivo": "razvoj",
    "scena": "prečice ?novo="
@@ -3953,7 +4585,7 @@
    "kat": "samo za razvoj",
    "izvor": "speak",
    "mesta": [
-    "novoGo · game.js:6264"
+    "novoGo · game.js:7556"
    ],
    "nivo": "razvoj",
    "scena": "prečice ?novo="
@@ -3965,7 +4597,7 @@
    "kat": "samo za razvoj",
    "izvor": "speak",
    "mesta": [
-    "novoGo · game.js:6269"
+    "novoGo · game.js:7561"
    ],
    "nivo": "razvoj",
    "scena": "prečice ?novo="
@@ -4049,7 +4681,7 @@
    "kat": "zagonetka",
    "izvor": "world.js clue",
    "mesta": [
-    "world.js:228"
+    "world.js:247"
    ],
    "nivo": "san",
    "scena": "Četiri odaje sna"
@@ -4061,7 +4693,7 @@
    "kat": "zagonetka",
    "izvor": "world.js hint",
    "mesta": [
-    "world.js:228"
+    "world.js:247"
    ],
    "nivo": "san",
    "scena": "Četiri odaje sna"
@@ -4073,7 +4705,7 @@
    "kat": "zagonetka",
    "izvor": "world.js wrong",
    "mesta": [
-    "world.js:228"
+    "world.js:247"
    ],
    "nivo": "san",
    "scena": "Četiri odaje sna"
@@ -4085,7 +4717,7 @@
    "kat": "zagonetka",
    "izvor": "world.js win",
    "mesta": [
-    "world.js:228"
+    "world.js:247"
    ],
    "nivo": "san",
    "scena": "Četiri odaje sna"
@@ -4097,7 +4729,7 @@
    "kat": "zagonetka",
    "izvor": "world.js clue",
    "mesta": [
-    "world.js:232"
+    "world.js:251"
    ],
    "nivo": "san",
    "scena": "Četiri odaje sna"
@@ -4109,7 +4741,7 @@
    "kat": "zagonetka",
    "izvor": "world.js hint",
    "mesta": [
-    "world.js:232"
+    "world.js:251"
    ],
    "nivo": "san",
    "scena": "Četiri odaje sna"
@@ -4121,7 +4753,7 @@
    "kat": "zagonetka",
    "izvor": "world.js wrong",
    "mesta": [
-    "world.js:232"
+    "world.js:251"
    ],
    "nivo": "san",
    "scena": "Četiri odaje sna"
@@ -4133,7 +4765,7 @@
    "kat": "zagonetka",
    "izvor": "world.js win",
    "mesta": [
-    "world.js:232"
+    "world.js:251"
    ],
    "nivo": "san",
    "scena": "Četiri odaje sna"
@@ -4145,7 +4777,7 @@
    "kat": "zagonetka",
    "izvor": "world.js clue",
    "mesta": [
-    "world.js:235"
+    "world.js:254"
    ],
    "nivo": "san",
    "scena": "Četiri odaje sna"
@@ -4157,7 +4789,7 @@
    "kat": "zagonetka",
    "izvor": "world.js hint",
    "mesta": [
-    "world.js:235"
+    "world.js:254"
    ],
    "nivo": "san",
    "scena": "Četiri odaje sna"
@@ -4169,7 +4801,7 @@
    "kat": "zagonetka",
    "izvor": "world.js clue",
    "mesta": [
-    "world.js:238"
+    "world.js:257"
    ],
    "nivo": "san",
    "scena": "Četiri odaje sna"
@@ -4181,7 +4813,55 @@
    "kat": "zagonetka",
    "izvor": "world.js hint",
    "mesta": [
-    "world.js:238"
+    "world.js:257"
+   ],
+   "nivo": "san",
+   "scena": "Četiri odaje sna"
+  },
+  {
+   "id": "d3ca294234f",
+   "who": "GUSLAR",
+   "text": "„Pa pripasa sablju okovanu, i prigrnu ćurak od kurjaka; pa uzimlje koplje ubojito, pa se spušta u podrume Šarcu; pa natoči tuluminu vina, objesi je o unkaš Šarinu, s desne strane tešku topuzinu, da ne kriva ni tamo ni amo.” Kucni topuzom u kamenove onim redom kojim se Marko opremao za megdan.",
+   "kat": "zagonetka",
+   "izvor": "world.js clue",
+   "mesta": [
+    "world.js:339"
+   ],
+   "nivo": "san",
+   "scena": "Četiri odaje sna"
+  },
+  {
+   "id": "d628c3b2b69",
+   "who": "GUSLAR",
+   "text": "Kucni u četiri kamena redom kojim se Marko opremao. Zapis je kod kule.",
+   "kat": "zagonetka",
+   "izvor": "world.js hint",
+   "mesta": [
+    "world.js:340"
+   ],
+   "nivo": "san",
+   "scena": "Četiri odaje sna"
+  },
+  {
+   "id": "d6c18d856a0",
+   "who": "GUSLAR",
+   "text": "NIJE SE TAKO OPREMAO",
+   "kat": "zagonetka",
+   "izvor": "world.js wrong",
+   "mesta": [
+    "world.js:340"
+   ],
+   "nivo": "san",
+   "scena": "Četiri odaje sna"
+  },
+  {
+   "id": "d62d15d93fc",
+   "who": "GUSLAR",
+   "text": "Sablja, koplje, tulum vina i teška topuzina: Marko je opremljen za megdan. Kapija Prilepa se otvara.",
+   "kat": "zagonetka",
+   "izvor": "world.js win",
+   "mesta": [
+    "world.js:340"
    ],
    "nivo": "san",
    "scena": "Četiri odaje sna"
@@ -4319,9 +4999,9 @@
    "scena": "Probni nivoi"
   },
   {
-   "id": "d2472c4f326",
+   "id": "d7a669f3ba0",
    "who": "GUSLAR",
-   "text": "Zimski prevoj. Barjaci vode do kule na prevoju, ali karaula na sedlu otvara vrata samo na daleki prekidač. Vilin trag čeka kraj ledenog izvora, ispod snega.",
+   "text": "Pod Varadinom. Barjaci vode preko zelenih brda do polja pod Varadinom, ali karaula na brdu otvara vrata samo na daleki prekidač. Vilin trag čeka kraj izvora, u travi.",
    "kat": "greybox (probni nivoi)",
    "izvor": "greybox-nivoi-pohodi.js",
    "mesta": [
@@ -4419,127 +5099,187 @@
   {
    "src": "chapters[zone].message",
    "who": null,
-   "mesto": "start · game.js:191"
+   "mesto": "start · game.js:196"
   },
   {
    "src": "chapters[zone].message",
    "who": null,
-   "mesto": "enterChapter · game.js:269"
+   "mesto": "enterChapter · game.js:289"
   },
   {
    "src": "DEF_TEXT[zone]",
    "who": null,
-   "mesto": "updateDefense · game.js:931"
+   "mesto": "updateDefense · game.js:952"
   },
   {
    "src": "`${M.name} (${M.key}). ${M.text}`",
    "who": null,
-   "mesto": "uzmiMoc · game.js:1725"
+   "mesto": "uzmiMoc · game.js:1840"
   },
   {
    "src": "`${L.name}. ${VARIANTS[v].intro}${LEVEL_INTRO[L.id]||L.design?.goal||'Prati put do barjaka.'}`",
    "who": null,
-   "mesto": "startLevel · game.js:2182"
+   "mesto": "startLevel · game.js:2311"
   },
   {
    "src": "`${c.name} — iz pesme „${c.song}”. ${c.perk}.`",
    "who": null,
-   "mesto": "collectCudo · game.js:2220"
+   "mesto": "collectCudo · game.js:2350"
   },
   {
    "src": "VRH_REC[i]",
    "who": null,
-   "mesto": "useVrh · game.js:3087"
+   "mesto": "useVrh · game.js:3279"
   },
   {
    "src": "VRH_VILA[t.said]",
    "who": null,
-   "mesto": "updateUrvina · game.js:3100"
+   "mesto": "updateUrvina · game.js:3292"
   },
   {
    "src": "t.clue",
    "who": null,
-   "mesto": "sanClue · game.js:3165"
+   "mesto": "sanClue · game.js:3357"
   },
   {
    "src": "txt",
    "who": "(who)",
-   "mesto": "updateKosovka · game.js:3220"
+   "mesto": "updateKosovka · game.js:3427"
   },
   {
    "src": "txt",
    "who": "(who)",
-   "mesto": "updateSabljaPesma · game.js:3458"
+   "mesto": "updateJezdi · game.js:3455"
+  },
+  {
+   "src": "txt",
+   "who": "(who)",
+   "mesto": "updateAvlija · game.js:3499"
+  },
+  {
+   "src": "txt",
+   "who": "(who)",
+   "mesto": "updateMarica · game.js:3768"
+  },
+  {
+   "src": "SABLJA_RAZGOVOR[0][2]",
+   "who": "GUSLAR",
+   "mesto": "updateTabor · game.js:3805"
+  },
+  {
+   "src": "CADOR_A",
+   "who": "GUSLAR",
+   "mesto": "updateCador · game.js:3835"
+  },
+  {
+   "src": "CADOR_B",
+   "who": "GUSLAR",
+   "mesto": "updateCador · game.js:3842"
+  },
+  {
+   "src": "ZEDJ_KUNE[0]",
+   "who": "MARKO",
+   "mesto": "updateZedj · game.js:3947"
+  },
+  {
+   "src": "ZEDJ_KUNE[1]",
+   "who": "MARKO",
+   "mesto": "updateZedj · game.js:3947"
+  },
+  {
+   "src": "ZEDJ_VILA",
+   "who": "VILA IZ GORICE",
+   "mesto": "updateZedj · game.js:3949"
+  },
+  {
+   "src": "BROD_BUDI",
+   "who": "GUSLAR",
+   "mesto": "updateJezerce · game.js:3971"
+  },
+  {
+   "src": "txt",
+   "who": "(who)",
+   "mesto": "updateSabljaPesma · game.js:4446"
   },
   {
    "src": "HINTS.vila",
    "who": null,
-   "mesto": "updatePotera · game.js:3614"
+   "mesto": "updatePotera · game.js:4606"
   },
   {
    "src": "txt",
    "who": "(who)",
-   "mesto": "updateJahanje · game.js:3697"
+   "mesto": "updateJahanje · game.js:4698"
   },
   {
    "src": "PV_VILA[P.round]",
    "who": "VILA",
-   "mesto": "pvTick · game.js:3744"
+   "mesto": "pvTick · game.js:4745"
   },
   {
    "src": "PV_MILOS[P.round]",
    "who": "MILOŠ",
-   "mesto": "pvTick · game.js:3745"
+   "mesto": "pvTick · game.js:4746"
   },
   {
    "src": "PV_MILOS[0]",
    "who": "MILOŠ",
-   "mesto": "pvTick · game.js:3747"
+   "mesto": "pvTick · game.js:4748"
   },
   {
    "src": "`Miloš peva, vila mu otpeva; lepše grlo u Miloša carsko, jeste lepše nego je u vile.${k>.75?' Gusle su te slušale kao nikog.':''}`",
    "who": null,
-   "mesto": "pvPesmaKraj · game.js:3750"
+   "mesto": "pvPesmaKraj · game.js:4751"
+  },
+  {
+   "src": "R.pesma",
+   "who": "GUSLAR",
+   "mesto": "updateRadnici · game.js:5137"
+  },
+  {
+   "src": "R.text",
+   "who": "MARKO",
+   "mesto": "markoRecTick · game.js:5214"
   },
   {
    "src": "tr(B.uvod)",
    "who": null,
-   "mesto": "updateBranik · game.js:4280"
+   "mesto": "updateBranik · game.js:5417"
   },
   {
    "src": "tr(B.kraj)",
    "who": null,
-   "mesto": "updateBranik · game.js:4286"
+   "mesto": "updateBranik · game.js:5423"
   },
   {
-   "src": "KIT_INTRO[c.kit]||`${c.name} ti preči put. Pazi na njegov poseban napad, Marko!`",
+   "src": "KIT_INTRO[KIT_INTRO[c.look]?c.look:c.kit]||`${c.name} ti preči put. Pazi na njegov poseban napad, Marko!`",
    "who": null,
-   "mesto": "updateArena · game.js:4568"
+   "mesto": "updateArena · game.js:5707"
   },
   {
    "src": "HINTS[key]",
    "who": null,
-   "mesto": "hintOnce · game.js:5012"
+   "mesto": "hintOnce · game.js:6225"
   },
   {
    "src": "`${FOE_BOOK[t].name}: ${FOE_BOOK[t].weak}`",
    "who": null,
-   "mesto": "bookSee · game.js:5449"
+   "mesto": "bookSee · game.js:6662"
   },
   {
    "src": "t",
    "who": null,
-   "mesto": "takeZapis · game.js:5676"
+   "mesto": "takeZapis · game.js:6915"
   },
   {
    "src": "...q",
    "who": null,
-   "mesto": "playStory · game.js:6131"
+   "mesto": "playStory · game.js:7423"
   },
   {
    "src": "world.gb.L.uvod",
    "who": null,
-   "mesto": "startGreybox · game.js:6186"
+   "mesto": "startGreybox · game.js:7478"
   }
  ]
 }

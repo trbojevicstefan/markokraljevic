@@ -281,6 +281,7 @@ const stand=x=>{const {p,world}=api.state();const t=world.traps.find(t=>t.kind==
  ok(S.ljudi.filter(s=>s.gleda===G.x).length===2&&S.kokoske.length>=4,'village: two of its people listen to the guslar, hens peck about the yards');
  {const h=S.kokoske[0],hx=h.x;Object.assign(p,{x:h.x-90,y:h.y,vx:0,vy:0,grounded:true});api.keys.add('KeyD');step(100);api.keys.clear();ok(h.x>hx+40,'village: a hen scatters when Marko runs through ('+Math.round(h.x-hx)+' px)');}
  Object.assign(p,{x:S.x0+60,y:S.y,vx:0,vy:0,grounded:true});api.keys.add('KeyD');step(120);const run=p.vx;ok(run>240&&!api.slusa(),'listening: with nothing being said Marko runs ('+Math.round(run)+' px/s)');
+ api.speak('Novak kovač potkova Šarca, a jedna potkova osta u selu, da se pamti. Šarac te čeka; ti oteraj odred iz sela.',8);step(90);ok(!api.slusa()&&p.vx>240,'listening: a line does not hold Marko, he runs on while it is said ('+Math.round(p.vx)+' px/s)');step(120*9);Object.assign(p,{x:S.x0+60,y:S.y,vx:0,vy:0,grounded:true});step(120);
  api.slusaProbaj(true);const x0=p.x;api.speak('Kažu da je ovde potkovan Šarac i da je jedna potkova ostala u selu. Selo je pod opsadom: oteraj odred i stigni do barjaka.',7);step(90);const B=api.slusa()?.B;
  ok(api.slusa()&&p.vx<125&&p.vx>90,'listening: while the line is said he goes at a walk ('+Math.round(p.vx)+' px/s)');
  ok(B>x0+200&&B<=x0+560,'listening: the veil stands down the road ('+Math.round(B-x0)+' px ahead of where the line began)');
@@ -290,11 +291,11 @@ const stand=x=>{const {p,world}=api.state();const t=world.traps.find(t=>t.kind==
  // a foe who has seen him frees him at once; one who has not is not woken from afar while he listens
  const e=w.enemies[0];Object.assign(e,{alive:true,alert:false,spava:false,x:p.x+600,y:p.y,hp:e.maxHp,mode:'idle'});api.speak('Novak kovač potkova Šarca, a jedna potkova osta u selu, da se pamti. Šarac te čeka; ti oteraj odred iz sela.',8);step(60);
  ok(api.slusa()&&!e.alert&&api.slusa().B<e.x-330,'listening: a foe who has not seen him stays unaware, and the veil stands short of him');
- e.alert=true;step(3);ok(!api.slusa(),'listening: a foe who has seen him frees him: no walk and no veil in a fight');e.alive=false;api.slusaProbaj(false);api.keys.clear();step(120*9);
+ e.alert=true;step(3);ok(!api.slusa(),'listening: a foe who has seen him frees him: no walk and no veil in a fight');e.alive=false;api.keys.clear();step(120*9);
  // the guslar: the verses are sung for 10.3 s; Marko walks past him and waits at the veil behind him
  Object.assign(p,{x:G.x-420,y:G.y,vx:0,vy:0,grounded:true});api.keys.add('KeyD');until(()=>G.state==='peva',120*4,'the guslar begins');step(120);
  ok(api.slusa()?.g===G&&p.vx<125,'guslar: while he sings Marko walks');const GB=Math.min(G.x+520,G.x1-60);step(120*8);ok(p.x===GB,'guslar: the veil stands behind the guslar until the verses are sung ('+Math.round(GB-G.x)+' px past him)');
- const k=(120*9+until(()=>!api.slusa(),120*4,'the verses end'))/120;ok(k>10&&k<11.5,'guslar: the three verses take their ten seconds ('+k.toFixed(1)+' s)');step(120);ok(p.x>GB+60,'guslar: then the road is open');api.keys.clear();
+ const k=(120*9+until(()=>!api.slusa(),120*4,'the verses end'))/120;ok(k>10&&k<11.5,'guslar: the three verses take their ten seconds ('+k.toFixed(1)+' s)');step(120);ok(p.x>GB+60,'guslar: then the road is open');api.keys.clear();api.slusaProbaj(false);
  // the people come out and cheer by the well when the champion of the village has fallen
  const C=w.enemies.find(e=>e.champion),W2=api.state().world,gx=W2.level.goal.x;C.alive=true;step(3);ok(!W2.seljaniSlave&&S.ljudi.some(s=>s.slavi),'village: while the bashi holds the village its people stay in their houses');
  api.slay(C);step(120*3);Object.assign(p,{x:gx-300,y:W2.level.goal.y,vx:0,vy:0,grounded:true});step(120);ok(W2.seljaniSlave&&S.ljudi.filter(s=>s.slavi&&s.rekao).length>=2,'village: the bashi fallen, they come out to the well and cheer');

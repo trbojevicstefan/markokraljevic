@@ -428,7 +428,7 @@ export function buildLayout(L,variant='day'){
    crate(x0+w*.55,'kovceg',{y:gy+deep,loot:{coins:fr(20,28)}});rewards.push({x:x0+w*.3,y:gy+deep,prio:1});spots.push({x:x0+w*.72,y:gy+deep});
    x+=w;run=null;ground(fr(280,340));},
   // a hill: up a slope, along its top, down the other side. A hollow: down into a dip and up again. Their own dice (fr).
-  breg(){const h=fr(84,112);ground(fr(120,160));ramp(-h);const len=fr(300,420),x0=x;ground(len);spots.push({x:x0+len*.5,y:gy});ramp(h);ground(fr(140,200));},
+  breg(){const h=fr(84,112);ground(fr(120,160));ramp(-h);const len=fr(300,420),x0=x;ground(len);run.hum=true;run.humLo=gy+h;spots.push({x:x0+len*.5,y:gy});ramp(h);ground(fr(140,200));},
   uvala(){const d=Math.min(fr(84,110),LOW-gy);ground(fr(120,160));if(d<50){ground(fr(300,400));return;}ramp(d);const len=fr(320,440),x0=x;ground(len);spots.push({x:x0+len*.5,y:gy});ramp(-d);ground(fr(140,200));},
   // a gate on a clock, too far from its lever to reach at a run: it is passed with the vila's trace (V by the gate, back to
   // the lever, pull it, V again). The same timed gate as `lever`, with a longer road and a shorter clock. Its own dice (fr).
@@ -485,7 +485,7 @@ export function buildLayout(L,variant='day'){
   tajna(){const x0=x,len=680,w=230,deep=180,cx=x0+250;ground(cx-x0);run=null;x=cx+w;ground(x0+len-x);
    platforms.push({x:cx,y:gy,w,h:26,kind:'cracked',solid:true});block(cx-20,w+40,gy+deep,{cellar:true});ladders.push({x:cx+26,top:gy,bottom:gy+deep,side:-1,skriven:true});
    crate(cx+190,'kovceg',{y:gy+deep,loot:{coins:ri(36,44)}});cellars.push({x:cx+w/2,y:gy+deep});tajne.push({x:cx+132,y:gy+deep-44});busy.push([cx-60,cx+w+60]);},
-  boss(type){const x0=x,len=type==='vezir'||type==='prekomorac'?1500:type==='brodarica'?1300:ri(1000,1080),g0=gy;ground(len);boss={type,x:Math.round(x0+len*.68),y:g0,gy:g0,x0,x1:x0+len};busy.push([x0,x0+len]);
+  boss(type){const x0=x,len=type==='vezir'||type==='prekomorac'?1500:type==='brodarica'?1300:ri(1000,1080)+(type==='kopljanik'?280:0),g0=gy;ground(len);boss={type,x:Math.round(x0+len*.68),y:g0,gy:g0,x0,x1:x0+len};busy.push([x0,x0+len]);
    const plank=(k,dy,w=150)=>platforms.push({x:Math.round(x0+len*k-w/2),y:g0-dy,w,h:18,kind:'plank',arena:true});
    ({oklopnik(){for(const k of[.13,.87])block(x0+len*k-35,70,g0-95,{pillar:true});plank(.5,175);for(const k of[.33,.67])platforms.push({x:Math.round(x0+len*k-28),y:g0-62,w:56,h:62,kind:'teret',solid:true,push:true,megdanBure:true});},   // he rams the pillars
      akindzija(){plank(.3,140);plank(.7,140);},vezir(){plank(.22,140);plank(.5,180);plank(.78,140);},brodarica(){plank(.25,140);plank(.5,175);plank(.75,140);},                                                    // jump up as the rider passes
@@ -507,6 +507,17 @@ export function buildLayout(L,variant='day'){
  if(!boss&&!L.peace)room.arena();const x0=x;ground(520);const goal={x:x0+380,y:gy};const width=x;
  // a land whose song ends with a bird on the wing (L.soko) lets it fly off from beside the end banner
  if(L.soko)traps.push(sokoGlasnik({x:goal.x+60,y:goal.y,text:L.soko}));
+ // Stefan, 9. 12. 2026: „možeš da postaviš neke još platforme na koje možemo da skačemo”. On the open stretches of Kosovsko
+ // selo stands a hay cart or a pile of chests to jump on (a plank with `rekvizit`: game.js draws the thing under it), and
+ // from it planks lead up to a jug or a chest. Their own dice, so the rest of the land stays as it was.
+ if(L.id==='selo'){const R3=seeded(L.id+'|skakalice'),r3=(a,b)=>Math.floor(a+R3()*(b-a+1));let n=0;
+  const mid=x*.5,zauzeto=(a,b,q)=>busy.some(([c,d])=>b>c&&a<d)||breakables.some(o=>o.x>a-30&&o.x<a+215&&Math.abs(o.y-q.y)<4)||traps.some(t=>{const c=t.x0??t.x,d=t.x1??(t.x+(t.w||0));return b>c-60&&a<d+60;})||ladders.some(l=>l.x>a-70&&l.x<b+70)||platforms.some(o=>o!==q&&o.x<b+30&&o.x+o.w>a-30&&o.y<q.y+200&&o.y>q.y-420)||(boss&&b>boss.x0-320)||b>goal.x-300||(b>mid-700&&a<mid+700);
+  const pl=(px,py,w,o={})=>{const s={x:Math.round(px),y:Math.round(py),w,h:18,kind:'plank',...o};platforms.push(s);return s;};
+  for(const q of platforms.filter(q=>q.ground&&!q.tower&&!q.hum).sort((a,b)=>a.x-b.x))for(let a=Math.max(q.x+60,1560);a+360<q.x+q.w-60;a+=20){if(zauzeto(a,a+360,q))continue;const g=q.y,t=n++%3;
+   if(t===0){pl(a+18,g-103,120,{rekvizit:'prop-kola-seno',rekX:a+101,rh:120,gy:g});const s=pl(a+215,g-206,130);crate(s.x+65,'cup',{y:s.y,loot:{coins:r3(6,9)}});}
+   else if(t===1){pl(a+56,g-104,82,{rekvizit:'prop-sanduci',rekX:a+102,rh:110,gy:g});pl(a+195,g-200,110);const s=pl(a+245,g-302,115);crate(s.x+58,'kovceg',{y:s.y,loot:{coins:r3(12,18)}});}
+   else{pl(a+20,g-105,130);const s=pl(a+205,g-205,140);crate(s.x+70,'korpa',{y:s.y,loot:{coins:r3(3,6)}});}
+   busy.push([a,a+360]);a+=r3(500,800);}}
  // the best reward hides the land's marvel, the others become chests
  rewards.sort((a,b)=>b.prio-a.prio);const cudo=CUDA.find(c=>c.land===L.id);
  rewards.forEach((r,i)=>{if(i===0&&cudo)r.cudo=cudo.id;else crate(r.x,'kovceg',{y:r.y,loot:{coins:ri(14,22)}});});

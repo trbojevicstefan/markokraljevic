@@ -75,7 +75,7 @@ async function arena(id){await api.startLevel(levelOf(id),'day');api.keys.clear(
 function finish(c,tag){for(let i=0;i<120*12&&c.alive;i++){const P0=P();P0.hp=P0.maxHp;if(S().finisher||S().grapple){if(i%8===0)tap(P0.hvat||'KeyJ');else step();continue;}
   if(i%30)  {step();continue;}
   c.hp=Math.min(c.hp,1);c.invT=0;c.armor=0;if(c.flag)c.flag.up=false;c.kitOpen=1;c.mounted=false;
-  const side=Math.sign(P0.x-c.x)||-1;Object.assign(P0,{x:c.x+side*50,y:c.y,vx:0,vy:0,grounded:true,climb:null,face:-side,attack:0,cooldown:0,down:0,dash:0});tap('KeyK');}
+  const side=Math.sign(P0.x-c.x)||-1;Object.assign(P0,{x:c.x+side*50,y:c.y,vx:0,vy:0,grounded:true,climb:null,ledgeT:0,hang:false,ledge:null,face:-side,attack:0,cooldown:0,down:0,dash:0});tap('KeyK');}
  return!c.alive;}
 
 const report=[],ALL=['podizač','lanac','potres','gaz','klizanje','trag','oko','karta'];

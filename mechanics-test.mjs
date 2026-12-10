@@ -277,9 +277,9 @@ async function walkWith(keysDown){const q=await flat();const x0=S().p.x;for(cons
  stand(c.x+c.w/2,c.y);p.invuln=0;let fell=false;for(let i=0;i<120*4&&!fell;i++){step();fell=p.y<c.y-100;}step(240);
  ok(Math.abs(safe-(c.x-60))<2&&fell&&p.grounded&&!p.on?.crumble&&p.x<c.x,`sigurno tlo (${id}): a plank that gave way is not firm ground; Ravijojla sets Marko down before it`);}
 // none of the three waits for a pohod: in the first pohod, with no skill learned, they work while the ground roll still waits
-{storage.set('marko-skills','[]');await flat();const p=S().p;const locked=!api.has('kolut');tap('ShiftLeft');const rolled=p.dash>0;step(120);
+{storage.set('marko-skills','[]');await flat();const p=S().p;const locked=!api.has('kolut');tap('ShiftLeft');const hopped=p.dash>0&&p.backstep;step(120);api.keys.add('KeyD');step(2);tap('ShiftLeft');const rolled=p.dash>0;api.keys.delete('KeyD');step(120);
  tap('Space');step(26);tap('Space');const winged=p.kriloUsed;step(6);tap('ShiftLeft');const dashed=p.airDash;step(200);tap('KeyV');const traced=!!p.trag;step(200);
- ok(locked&&!rolled&&winged&&dashed&&traced,'first pohod: the wing, the dash in the air and the fairy\'s trace are known from the start; the roll still waits for its pohod');
+ ok(locked&&hopped&&!rolled&&winged&&dashed&&traced,'first pohod: the hop back, the wing, the dash in the air and the fairy\'s trace are known from the start; the roll still waits for its pohod');
  storage.set('marko-skills',JSON.stringify(api.SKILLS.map(k=>k.id)));}
 // the gamepad, read by the game's own pollPads with a pad held in the hand: ↓ + RT leaves the fairy's trace, RT alone is still the fairy
 {const grab=name=>{const i=source.indexOf(name);let d=0,j=source.indexOf('{',i);for(;j<source.length;j++){if(source[j]==='{')d++;else if(source[j]==='}'&&--d===0)break;}return source.slice(i,j+1);};
@@ -369,7 +369,7 @@ async function walkWith(keysDown){const q=await flat();const x0=S().p.x;for(cons
   ok(api.amState().slots===4&&d,'amajlije: with the girdle there are four places, and the falcon\'s claw fits beside the heart stone');
   stand(600,590);step(2);tap('Space');step(30);tap('ShiftLeft');step(30);tap('ShiftLeft');ok(S().p.airDash&&S().p.naletN===2,'amajlije: the falcon\'s claw gives two dashes in one flight');step(120);
   storage.set('marko-amajlije',JSON.stringify({have:api.AMAJLIJE.map(a=>a.id),on:[],slots:3}));api.resetMoci2();
-  const kill=async on=>{if(on){storage.set('marko-amajlije',JSON.stringify({have:api.AMAJLIJE.map(a=>a.id),on:['hajducka-kesa'],slots:3}));api.resetMoci2();}const w=await start('selo');quiet(w);const e=w.enemies.find(e=>!e.champion&&!e.elite);e.alive=true;e.hp=1;stand(e.x-60,e.y);S().p.face=1;const n=S().bank;tap('KeyJ');step(20);for(const c of S().coins){c.x=S().p.x;c.y=S().p.y-30;}step(240);return e.alive?-99:S().bank-n;};
+  const kill=async on=>{if(on){storage.set('marko-amajlije',JSON.stringify({have:api.AMAJLIJE.map(a=>a.id),on:['hajducka-kesa'],slots:3}));api.resetMoci2();}const w=await start('selo');quiet(w);const e=w.enemies.find(e=>!e.champion&&!e.elite);e.alive=true;e.hp=1;stand(e.x-60,e.y);S().p.face=1;const n=S().bank;tap('KeyJ');step(20);for(let i=0;i<240;i++){for(const c of S().coins){c.x=S().p.x;c.y=S().p.y-30;}step();}return e.alive?-99:S().bank-n;};
   const plainC=await kill(false),kesa=await kill(true);ok(kesa===plainC+2,`amajlije: the outlaw's purse adds 2 ducats to each fallen foe (${plainC} → ${kesa})`);
   fresh();}
  // Oznake i mapa

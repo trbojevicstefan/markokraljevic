@@ -238,10 +238,12 @@
  .uci:not(.ab){top:12px;bottom:auto;max-width:clamp(380px,calc(100vw - 860px),600px);animation:uciOdozgo .45s ease}
  #game-shell:has(.uci:not(.ab):not([hidden])) #dialogue{top:118px!important}
  #game-shell:has(#boss-hud:not([hidden])) .uci:not(.ab){top:150px}
- #game-shell:has(#boss-hud:not([hidden])) #dialogue{top:150px!important}
+ #game-shell:has(#boss-hud:not([hidden])) #dialogue{top:150px!important;width:min(760px,60vw)!important}
  #game-shell:has(#boss-hud:not([hidden])):has(.uci:not(.ab):not([hidden])) #dialogue{top:256px!important}
 }
 @keyframes uciOdozgo{from{opacity:0;transform:translate(-50%,-12px)}}
+/* 9. 12. 2026 (Stefan: „koliko teksta preko teksta ima”): dok stoji naslov (pohod, megdan), replika, obaveštenje i kartica veštine se ne vide */
+#game-shell.naslov-ide #dialogue,#game-shell.naslov-ide #toast,#game-shell.naslov-ide .uci:not(.ab){opacity:0!important;transition:opacity .2s}
 /* ================= Napredak kao u WoW-u (Stefan, 16. 11.): Junak, Veštine, Torba, Kovač u jednom prozoru bez skrolovanja =================
    Kvadratna polja sa ikonom (stepen u uglu), drvo veština u tri grane, oprema oko Marka, osobine sa strane, opis izabranog desno. */
 .napredak{background:linear-gradient(#0d0405cc,#0d0405e6),url(assets/world/riznica-unutra.webp) center/cover no-repeat}
